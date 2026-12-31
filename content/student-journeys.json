@@ -1,0 +1,58 @@
+{
+  "_instructions": "Add new student transformation stories to the 'stories' array below. Set 'featured': true on the story you want highlighted in the main spotlight card. Leave 'photo' empty or point to a local file in images/journeys/ for the fastest, most reliable loading.",
+  "stories": [
+    {
+      "id": "muhammed-ameen",
+      "name": "Muhammed Ameen",
+      "initials": "MA",
+      "age": "15 years old",
+      "location": "Perumbavoor, Kerala, India",
+      "role": "Co-Founder & CEO, ABCCODERS",
+      "categories": ["Young Entrepreneur", "Coding & Tech", "Global Impact"],
+      "badge": "Featured Journey",
+      "headline": "From coding at age 8 to leading a 20-member EdTech team at 15",
+      "summary": "Started learning to code at 8, began teaching peers at 9, and co-founded ABCCODERS at 10 — now reaching 1,000+ learners worldwide with a team of 20 teachers and sales members.",
+      "photo": "images/journeys/muhammed-ameen.jpg",
+      "photoAlt": "Portrait of Muhammed Ameen, Co-Founder and CEO of ABCCODERS",
+      "keyOutcome": "1,000+ students taught globally",
+      "metrics": [
+        { "value": "Age 8", "label": "Started coding" },
+        { "value": "Age 10", "label": "Launched ABCCODERS" },
+        { "value": "20+", "label": "Teachers & sales team" },
+        { "value": "1,000+", "label": "Global learners taught" }
+      ],
+      "arc": {
+        "before": "Like millions of curious kids, Ameen started from scratch — picking up coding fundamentals at age 8 instead of waiting for college or a formal degree.",
+        "turningPoint": "Just one year later at age 9, he turned curiosity into contribution by teaching other students. By age 10, that momentum grew into launching his own online learning platform, ABCCODERS.",
+        "after": "Today at 15, Ameen is Co-Founder & CEO of ABCCODERS, leading 20 teachers and sales team members, teaching 1,000+ learners across the globe — including engineering students — and speaking on national stages."
+      },
+      "timeline": [
+        { "stage": "Age 8", "title": "Discovered Coding", "detail": "Began learning coding early, building strong hands-on technical foundations." },
+        { "stage": "Age 9", "title": "Started Teaching", "detail": "Began sharing what he learned by teaching other students." },
+        { "stage": "Age 10", "title": "Co-Founded ABCCODERS", "detail": "Launched his online coding and learning platform venture." },
+        { "stage": "Age 15", "title": "Scaling Global Impact", "detail": "Leads a team of 20 teachers & sales members with 1,000+ students taught worldwide." }
+      ],
+      "highlights": [
+        "Featured across 30+ media outlets including Indian Express, Malayala Manorama, Mathrubhumi, Madhyamam Daily, Reporter TV, JoshTalks, 24 News, Media One, and Radio Suno Qatar",
+        "Recognized with 14+ awards and honors including Young Achiever Award 2023 (Natural Salon), TEXPO 2023, Kerala State Teachers Union, and JCI Kannur",
+        "Invited to 17+ programs and workshops including ICT Academy of Kerala, Nirmala College, Sapien Global, TinkerDay, and received a memento from Sri. Shashi Tharoor MP"
+      ],
+      "videos": [
+        {
+          "label": "Watch on JoshTalks",
+          "url": "https://www.youtube.com/watch?v=dLAgDYXYVyY",
+          "platform": "YouTube"
+        },
+        {
+          "label": "Turning Point Feature",
+          "url": "https://www.youtube.com/watch?v=6ghnonIzmV4",
+          "platform": "YouTube"
+        }
+      ],
+      "sourceUrl": "https://six-quicksand-a99.notion.site/MUHAMMED-AMEEN-10ec395da7bf445fa276aed729ada5b4",
+      "sourceLabel": "View Full Story Archive (Media, Awards & Events)",
+      "featured": true,
+      "publishedAt": "2026-12-31"
+    }
+  ]
+}

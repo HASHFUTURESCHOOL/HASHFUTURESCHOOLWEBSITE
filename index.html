@@ -45,6 +45,7 @@
     <!-- Styles -->
     <link rel="stylesheet" href="styles.css?v=1.5">
     <link rel="stylesheet" href="search.css?v=1">
+    <link rel="stylesheet" href="student-journeys.css?v=1">
 
     <!-- Tally Embed Script -->
     <script async src="https://tally.so/widgets/embed.js"></script>
@@ -1767,6 +1768,19 @@
             </div>
 
 
+        </div>
+    </section>
+
+    <!-- Student Transformation Journeys Section -->
+    <section class="student-journeys-section" id="student-journeys">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Student Transformation Journeys</span>
+                <h2>Real Learners. Real <span class="highlight">Transformations.</span></h2>
+                <p class="section-subtitle">Explore how young builders, creators, and curious learners turn early passion into real-world impact.</p>
+            </div>
+            <div class="sj-filters" id="sjFilters" hidden></div>
+            <div id="sjContent"></div>
         </div>
     </section>
 
@@ -3794,9 +3808,18 @@
         </div>
     </div>
 
+    <!-- Student Transformation Journey Modal -->
+    <div id="sjModal" class="sj-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="sjModalTitle">
+        <div class="sj-modal-dialog">
+            <button type="button" class="sj-modal-close" data-sj-close="1" aria-label="Close journey">&times;</button>
+            <div id="sjModalBody"></div>
+        </div>
+    </div>
+
     <script src="script.js"></script>
     <script src="newsletter.js"></script>
     <script src="search.js?v=1" defer></script>
+    <script src="student-journeys.js?v=1" defer></script>
 
 </body>
 
