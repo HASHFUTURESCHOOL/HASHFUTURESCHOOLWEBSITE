@@ -1,0 +1,527 @@
+/* ============================================
+   IIT Bombay — E-Cell, NEC Junior & IEntO 2026
+   Uses site design tokens from styles.css
+   ============================================ */
+
+.iitb-page {
+    --iitb-navy: #0B1120;
+    --iitb-indigo: #312E81;
+    --iitb-purple: #7C3AED;
+    --iitb-amber: #F59E0B;
+    --iitb-lime: #84CC16;
+    --iitb-emerald: #10B981;
+    --iitb-coral: #FF4B4B;
+    --iitb-slate: #334155;
+    --iitb-muted: #64748B;
+    --iitb-surface: #F8FAFC;
+}
+
+.iitb-hero {
+    padding: 132px 0 80px;
+    background:
+        radial-gradient(circle at 12% 18%, rgba(124, 58, 237, 0.16), transparent 36%),
+        radial-gradient(circle at 86% 16%, rgba(245, 158, 11, 0.14), transparent 34%),
+        linear-gradient(180deg, #0B1120 0%, #1E1B4B 100%);
+    color: #FFFFFF;
+}
+
+.iitb-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: 44px;
+    align-items: center;
+}
+
+.iitb-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: rgba(163, 230, 53, 0.16);
+    color: #BEF264;
+    border: 1px solid rgba(163, 230, 53, 0.35);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.iitb-hero h1 {
+    font-size: clamp(2.15rem, 4.2vw, 3.35rem);
+    line-height: 1.12;
+    font-weight: 800;
+    color: #FFFFFF;
+    letter-spacing: -0.025em;
+    margin: 0 0 18px;
+}
+
+.iitb-hero h1 .iitb-accent {
+    background: linear-gradient(135deg, #FCD34D 0%, #A3E635 60%, #38BDF8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.iitb-hero-lead {
+    font-size: 1.08rem;
+    line-height: 1.68;
+    color: rgba(255, 255, 255, 0.85);
+    margin: 0 0 26px;
+    max-width: 60ch;
+}
+
+.iitb-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.iitb-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 26px;
+    border-radius: 999px;
+    background: #FF4B4B;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none;
+    box-shadow: 0 12px 28px -12px rgba(255, 75, 75, 0.65);
+    transition: transform 0.2s ease;
+}
+
+.iitb-btn-primary:hover {
+    transform: translateY(-2px);
+}
+
+.iitb-btn-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 24px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #FFFFFF;
+    border: 1.5px solid rgba(255, 255, 255, 0.28);
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none;
+}
+
+.iitb-btn-outline:hover {
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.iitb-hero-art {
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 28px 60px -24px rgba(0, 0, 0, 0.55);
+    background: #0F172A;
+}
+
+.iitb-hero-art img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ---------- KPI Strip ---------- */
+
+.iitb-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin: -38px auto 0;
+    position: relative;
+    z-index: 3;
+}
+
+.iitb-kpi {
+    background: #FFFFFF;
+    border-radius: 20px;
+    padding: 22px 20px;
+    text-align: center;
+    border: 1px solid rgba(15, 23, 42, 0.07);
+    box-shadow: 0 18px 40px -20px rgba(15, 23, 42, 0.24);
+    border-top: 4px solid #7C3AED;
+}
+
+.iitb-kpi.is-gold { border-top-color: #F59E0B; }
+.iitb-kpi.is-emerald { border-top-color: #10B981; }
+.iitb-kpi.is-indigo { border-top-color: #4F46E5; }
+.iitb-kpi.is-coral { border-top-color: #FF4B4B; }
+
+.iitb-kpi strong {
+    display: block;
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: #0F172A;
+    line-height: 1.1;
+}
+
+.iitb-kpi span {
+    display: block;
+    font-size: 0.84rem;
+    color: #64748B;
+    font-weight: 500;
+    margin-top: 6px;
+}
+
+/* ---------- Sections ---------- */
+
+.iitb-section {
+    padding: 80px 0;
+}
+
+.iitb-section-alt {
+    background: var(--iitb-surface);
+    border-top: 1px solid rgba(15, 23, 42, 0.06);
+    border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.iitb-head {
+    max-width: 740px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.iitb-head h2 {
+    font-size: clamp(1.75rem, 3vw, 2.45rem);
+    line-height: 1.2;
+    font-weight: 800;
+    color: #0F172A;
+    margin: 0 0 12px;
+}
+
+.iitb-head p {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: #475569;
+    margin: 0;
+}
+
+/* ---------- Team Roster & Event Roles ---------- */
+
+.iitb-team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.iitb-role-card {
+    background: #FFFFFF;
+    border-radius: 22px;
+    padding: 26px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    box-shadow: 0 10px 26px -16px rgba(15, 23, 42, 0.14);
+}
+
+.iitb-role-tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+}
+
+.iitb-tag-purple { background: #EDE9FE; color: #6D28D9; }
+.iitb-tag-amber { background: #FEF3C7; color: #B45309; }
+.iitb-tag-emerald { background: #D1FAE5; color: #047857; }
+
+.iitb-role-card h3 {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #0F172A;
+    margin: 0 0 10px;
+}
+
+.iitb-role-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.iitb-role-card li {
+    font-size: 0.94rem;
+    font-weight: 600;
+    color: #334155;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background: #F8FAFC;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.iitb-mentor-bar {
+    margin-top: 24px;
+    padding: 20px 26px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #EEF2FF 0%, #F0FDF4 100%);
+    border: 1px solid rgba(79, 70, 229, 0.18);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.94rem;
+    color: #1E293B;
+}
+
+/* ---------- Timeline ---------- */
+
+.iitb-timeline {
+    position: relative;
+    max-width: 820px;
+    margin: 0 auto;
+    padding-left: 44px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.iitb-timeline::before {
+    content: '';
+    position: absolute;
+    left: 15px;
+    top: 14px;
+    bottom: 14px;
+    width: 3px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #64748B 0%, #7C3AED 35%, #F59E0B 68%, #10B981 100%);
+}
+
+.iitb-tl-item {
+    position: relative;
+    background: #FFFFFF;
+    border-radius: 18px;
+    padding: 20px 24px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    box-shadow: 0 8px 22px -14px rgba(15, 23, 42, 0.14);
+}
+
+.iitb-tl-num {
+    position: absolute;
+    left: -44px;
+    top: 20px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    color: #FFFFFF;
+    font-size: 0.82rem;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid #F8FAFC;
+    background: #7C3AED;
+}
+
+.iitb-tl-item:nth-child(1) .iitb-tl-num { background: #475569; }
+.iitb-tl-item:nth-child(2) .iitb-tl-num { background: #7C3AED; }
+.iitb-tl-item:nth-child(3) .iitb-tl-num { background: #D97706; }
+.iitb-tl-item:nth-child(4) .iitb-tl-num { background: #059669; }
+
+.iitb-tl-date {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #6D28D9;
+    background: #EDE9FE;
+    padding: 3px 10px;
+    border-radius: 999px;
+    margin-bottom: 6px;
+}
+
+.iitb-tl-item h3 {
+    font-size: 1.08rem;
+    font-weight: 800;
+    color: #0F172A;
+    margin: 0 0 6px;
+}
+
+.iitb-tl-item p {
+    font-size: 0.92rem;
+    line-height: 1.58;
+    color: #475569;
+    margin: 0;
+}
+
+/* ---------- iEntO 2026 Leaderboard Band ---------- */
+
+.iitb-iento-band {
+    background: linear-gradient(135deg, #0F172A 0%, #312E81 65%, #1E293B 100%);
+    color: #FFFFFF;
+    padding: 80px 0;
+}
+
+.iitb-iento-band .iitb-head h2,
+.iitb-iento-band .iitb-head p {
+    color: #FFFFFF;
+}
+
+.iitb-iento-band .iitb-head p {
+    color: rgba(255, 255, 255, 0.82);
+}
+
+.iitb-rank-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.iitb-rank-card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 22px;
+    padding: 28px;
+    text-align: center;
+    backdrop-filter: blur(8px);
+}
+
+.iitb-rank-badge {
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 999px;
+    background: rgba(251, 191, 36, 0.22);
+    color: #FCD34D;
+    font-size: 0.74rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.iitb-rank-num {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: #BEF264;
+    line-height: 1.05;
+    margin-bottom: 8px;
+}
+
+.iitb-rank-card h3 {
+    font-size: 1.2rem;
+    color: #FFFFFF;
+    margin: 0 0 8px;
+    font-weight: 800;
+}
+
+.iitb-rank-card p {
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.82);
+    margin: 0;
+}
+
+/* ---------- Other E-Cell Programs ---------- */
+
+.iitb-extra-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.iitb-extra-card {
+    background: #FFFFFF;
+    border-radius: 22px;
+    padding: 28px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    border-left: 5px solid #4F46E5;
+    box-shadow: 0 10px 26px -16px rgba(15, 23, 42, 0.14);
+}
+
+.iitb-extra-card.is-amber { border-left-color: #F59E0B; }
+
+.iitb-extra-card h3 {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #0F172A;
+    margin: 0 0 8px;
+}
+
+.iitb-extra-card p {
+    font-size: 0.94rem;
+    line-height: 1.62;
+    color: #475569;
+    margin: 0;
+}
+
+/* ---------- CTA ---------- */
+
+.iitb-cta-band {
+    padding: 72px 0 88px;
+}
+
+.iitb-cta-card {
+    background: linear-gradient(135deg, #312E81 0%, #7C3AED 55%, #0F172A 100%);
+    color: #FFFFFF;
+    border-radius: 28px;
+    padding: 48px 40px;
+    text-align: center;
+    box-shadow: 0 24px 56px -24px rgba(49, 46, 129, 0.45);
+}
+
+.iitb-cta-card h2 {
+    font-size: clamp(1.75rem, 3vw, 2.35rem);
+    color: #FFFFFF;
+    font-weight: 800;
+    margin: 0 0 12px;
+}
+
+.iitb-cta-card p {
+    max-width: 62ch;
+    margin: 0 auto 28px;
+    font-size: 1.02rem;
+    line-height: 1.62;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+/* ---------- Homepage Card Accent ---------- */
+
+.ip-card.is-iitb { border-top-color: #7C3AED; }
+.is-iitb .ip-card-tag { background: rgba(124, 58, 237, 0.92); }
+.is-iitb .ip-pills li { background: #EDE9FE; color: #6D28D9; }
+.is-iitb .ip-card-cta { background: #7C3AED; }
+
+@media (max-width: 960px) {
+    .iitb-hero {
+        padding: 112px 0 60px;
+    }
+
+    .iitb-hero-grid,
+    .iitb-team-grid,
+    .iitb-rank-grid,
+    .iitb-extra-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .iitb-kpis {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin-top: 24px;
+    }
+}
+
+@media (max-width: 560px) {
+    .iitb-section {
+        padding: 56px 0;
+    }
+
+    .iitb-kpis {
+        grid-template-columns: 1fr;
+    }
+
+    .iitb-cta-card {
+        padding: 36px 24px;
+    }
+}
