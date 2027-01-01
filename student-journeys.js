@@ -204,41 +204,163 @@
         attachImageFallbacks(els.content);
     }
 
+    var ARC_ICONS = {
+        before: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+        turning: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>',
+        after: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>'
+    };
+
+    var METRIC_ICONS = [
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>',
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>',
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M8.5 13L7 22l5-3 5 3-1.5-9"/></svg>',
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>'
+    ];
+
+    var HIGHLIGHT_ICONS = [
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>',
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>',
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>',
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.74V17h8v-2.26A7 7 0 0 0 12 2z"/></svg>'
+    ];
+
+    function ringGaugeMarkup(item, index) {
+        var pct = Math.max(0, Math.min(100, Number(item.percent) || 0));
+        var radius = 34;
+        var circ = 2 * Math.PI * radius;
+        var offset = circ - (pct / 100) * circ;
+        var color = escapeHtml(item.color || (index % 2 === 0 ? '#FF4B4B' : '#0EA5E9'));
+        return '' +
+            '<div class="sj-ring-card">' +
+                '<svg class="sj-ring-svg" viewBox="0 0 84 84" width="84" height="84" aria-hidden="true">' +
+                    '<circle class="sj-ring-track" cx="42" cy="42" r="' + radius + '"/>' +
+                    '<circle class="sj-ring-fill" cx="42" cy="42" r="' + radius + '" stroke="' + color + '" stroke-dasharray="' + circ.toFixed(1) + '" stroke-dashoffset="' + offset.toFixed(1) + '"/>' +
+                    '<text class="sj-ring-text" x="42" y="42" text-anchor="middle" dominant-baseline="central">' + escapeHtml(item.display || (pct + '%')) + '</text>' +
+                '</svg>' +
+                '<div class="sj-ring-meta">' +
+                    '<strong>' + escapeHtml(item.label) + '</strong>' +
+                    (item.sublabel ? '<span>' + escapeHtml(item.sublabel) + '</span>' : '') +
+                '</div>' +
+            '</div>';
+    }
+
     function openModal(storyId) {
         var story = stories.find(function (s) { return s.id === storyId; });
         if (!story || !els.modal || !els.modalBody) return;
 
         lastFocused = document.activeElement;
 
-        var metaParts = [story.name, story.age, story.location, story.role].filter(Boolean).map(escapeHtml).join(' • ');
+        var metaParts = [story.name, story.age, story.location].filter(Boolean).map(escapeHtml).join(' • ');
+        var heroImg = safeUrl(story.modalHero) || safeUrl(story.photo);
+        var heroAlt = escapeHtml(story.modalHeroAlt || story.photoAlt || (story.name + ' — Student Transformation Journey'));
+        var heroTags = (story.categories || []).slice(0, 3).map(function (c) {
+            return '<span class="sj-modal-pill">' + escapeHtml(c) + '</span>';
+        }).join('');
+
+        var heroMedia = heroImg
+            ? '<img src="' + escapeHtml(heroImg) + '" alt="' + heroAlt + '" data-sj-fallback-name="' + escapeHtml(story.name) + '" data-sj-fallback-initials="' + escapeHtml(story.initials || 'HF') + '">'
+            : '<div class="sj-media-fallback"><span class="sj-media-fallback-initials">' + escapeHtml(story.initials || 'HF') + '</span></div>';
+
+        var kpiHtml = (story.metrics || []).length
+            ? '<div class="sj-modal-kpis">' +
+                story.metrics.slice(0, 4).map(function (m, i) {
+                    return '<div class="sj-kpi-card sj-kpi-c' + (i % 4) + '">' +
+                        '<div class="sj-kpi-icon">' + METRIC_ICONS[i % METRIC_ICONS.length] + '</div>' +
+                        '<div class="sj-kpi-text">' +
+                            '<span class="sj-kpi-value">' + escapeHtml(m.value) + '</span>' +
+                            '<span class="sj-kpi-label">' + escapeHtml(m.label) + '</span>' +
+                        '</div>' +
+                    '</div>';
+                }).join('') +
+              '</div>'
+            : '';
+
         var arc = story.arc || {};
-        var arcHtml = '';
-        if (arc.before || arc.turningPoint || arc.after) {
-            arcHtml = '<div class="sj-arc-grid">' +
-                (arc.before ? '<div class="sj-arc-card"><div class="sj-arc-label">Starting Point</div><p>' + escapeHtml(arc.before) + '</p></div>' : '') +
-                (arc.turningPoint ? '<div class="sj-arc-card"><div class="sj-arc-label">Turning Point</div><p>' + escapeHtml(arc.turningPoint) + '</p></div>' : '') +
-                (arc.after ? '<div class="sj-arc-card"><div class="sj-arc-label">Where They Are Today</div><p>' + escapeHtml(arc.after) + '</p></div>' : '') +
+        var arcItems = [];
+        if (arc.before) arcItems.push({ cls: 'is-before', icon: ARC_ICONS.before, label: 'Starting Point', text: arc.before });
+        if (arc.turningPoint) arcItems.push({ cls: 'is-turning', icon: ARC_ICONS.turning, label: 'Turning Point', text: arc.turningPoint });
+        if (arc.after) arcItems.push({ cls: 'is-after', icon: ARC_ICONS.after, label: 'Where They Are Today', text: arc.after });
+
+        var arcHtml = arcItems.length
+            ? '<div class="sj-arc-grid">' +
+                arcItems.map(function (a, i) {
+                    return '<div class="sj-arc-card ' + a.cls + '">' +
+                        '<div class="sj-arc-head">' +
+                            '<span class="sj-arc-icon">' + a.icon + '</span>' +
+                            '<span class="sj-arc-label">' + a.label + '</span>' +
+                        '</div>' +
+                        '<p>' + escapeHtml(a.text) + '</p>' +
+                        (i < arcItems.length - 1 ? '<span class="sj-arc-arrow" aria-hidden="true">→</span>' : '') +
+                    '</div>';
+                }).join('') +
+              '</div>'
+            : '';
+
+        var infographicsHtml = '';
+        if (story.infographics && (Array.isArray(story.infographics.rings) && story.infographics.rings.length || Array.isArray(story.infographics.chips) && story.infographics.chips.length)) {
+            var rings = Array.isArray(story.infographics.rings) ? story.infographics.rings : [];
+            var chips = Array.isArray(story.infographics.chips) ? story.infographics.chips : [];
+            infographicsHtml = '' +
+                '<div class="sj-info-panel">' +
+                    (story.infographics.title ? '<div class="sj-info-panel-title">' + escapeHtml(story.infographics.title) + '</div>' : '') +
+                    '<div class="sj-info-grid">' +
+                        (rings.length ? '<div class="sj-rings-row">' + rings.map(ringGaugeMarkup).join('') + '</div>' : '') +
+                        (chips.length
+                            ? '<div class="sj-chips-box">' +
+                                (story.infographics.chipsLabel ? '<div class="sj-chips-label">' + escapeHtml(story.infographics.chipsLabel) + '</div>' : '') +
+                                '<div class="sj-chips-list">' + chips.map(function (c, i) {
+                                    return '<span class="sj-chip sj-chip-c' + (i % 5) + '">' + escapeHtml(c) + '</span>';
+                                }).join('') + '</div>' +
+                              '</div>'
+                            : '') +
+                    '</div>' +
                 '</div>';
         }
 
         var timelineHtml = (story.timeline || []).length
-            ? '<h4 class="sj-modal-block-title">Journey Milestones</h4>' +
-              '<div class="sj-timeline">' +
-              story.timeline.map(function (t) {
-                  return '<div class="sj-timeline-step">' +
-                      '<span class="sj-timeline-stage">' + escapeHtml(t.stage) + '</span>' +
-                      '<h4>' + escapeHtml(t.title) + '</h4>' +
-                      '<p>' + escapeHtml(t.detail) + '</p>' +
-                      '</div>';
+            ? '<h4 class="sj-modal-block-title"><span class="sj-title-dot sj-dot-coral"></span>Journey Milestones</h4>' +
+              '<div class="sj-timeline-flow">' +
+              story.timeline.map(function (t, i) {
+                  return '<div class="sj-tl-item sj-tl-c' + (i % 5) + '">' +
+                      '<div class="sj-tl-marker"><span>' + (i + 1) + '</span></div>' +
+                      '<div class="sj-tl-card">' +
+                          '<span class="sj-tl-stage">' + escapeHtml(t.stage) + '</span>' +
+                          '<h4>' + escapeHtml(t.title) + '</h4>' +
+                          '<p>' + escapeHtml(t.detail) + '</p>' +
+                      '</div>' +
+                  '</div>';
               }).join('') +
               '</div>'
             : '';
 
+        var quoteHtml = '';
+        if (story.quote && story.quote.text) {
+            quoteHtml = '' +
+                '<blockquote class="sj-quote-card">' +
+                    '<span class="sj-quote-mark" aria-hidden="true">“</span>' +
+                    '<p>' + escapeHtml(story.quote.text) + '</p>' +
+                    (story.quote.author ? '<footer>— ' + escapeHtml(story.quote.author) + '</footer>' : '') +
+                '</blockquote>';
+        }
+
+        var highlightTitle = story.highlightsTitle || 'Media, Awards & Recognition';
         var highlightsHtml = (story.highlights || []).length
-            ? '<h4 class="sj-modal-block-title">Media, Awards & Recognition</h4>' +
-              '<ul class="sj-highlights">' +
-              story.highlights.map(function (h) { return '<li>' + escapeHtml(h) + '</li>'; }).join('') +
-              '</ul>'
+            ? '<h4 class="sj-modal-block-title"><span class="sj-title-dot sj-dot-teal"></span>' + escapeHtml(highlightTitle) + '</h4>' +
+              '<div class="sj-hl-grid">' +
+              story.highlights.map(function (h, i) {
+                  var str = String(h || '');
+                  var sep = str.indexOf(': ');
+                  var head = sep > 0 && sep < 36 ? str.slice(0, sep) : '';
+                  var body = head ? str.slice(sep + 2) : str;
+                  return '<div class="sj-hl-card sj-hl-c' + (i % 4) + '">' +
+                      '<span class="sj-hl-icon">' + HIGHLIGHT_ICONS[i % HIGHLIGHT_ICONS.length] + '</span>' +
+                      '<div class="sj-hl-body">' +
+                          (head ? '<h5>' + escapeHtml(head) + '</h5>' : '') +
+                          '<p>' + escapeHtml(body) + '</p>' +
+                      '</div>' +
+                  '</div>';
+              }).join('') +
+              '</div>'
             : '';
 
         var videosHtml = (story.videos || []).map(function (v) {
@@ -254,15 +376,19 @@
 
         els.modalBody.innerHTML = '' +
             '<div class="sj-modal-hero">' +
-                mediaMarkup(story, false) +
+                heroMedia +
                 '<div class="sj-modal-hero-overlay">' +
-                    '<div style="font-size:0.85rem;opacity:0.9;">' + metaParts + '</div>' +
+                    (heroTags ? '<div class="sj-modal-pills">' + heroTags + '</div>' : '') +
+                    '<div class="sj-modal-meta">' + metaParts + '</div>' +
                     '<h3 id="sjModalTitle">' + escapeHtml(story.headline) + '</h3>' +
                 '</div>' +
             '</div>' +
             '<div class="sj-modal-content">' +
+                kpiHtml +
                 arcHtml +
+                infographicsHtml +
                 timelineHtml +
+                quoteHtml +
                 highlightsHtml +
                 '<div class="sj-modal-links">' +
                     videosHtml +

@@ -3,7 +3,7 @@
  *
  * The team registration form on /ijec posts here. This endpoint validates the
  * entry and forwards it straight to Future Assist, which is the system of
- * record for IJEC 2026: it stores the team, emails the lead founder and the
+ * record for IJEC 2027: it stores the team, emails the lead founder and the
  * adult mentor their reference and next steps, and raises the entry on the
  * programme desk (/admin/ijec) for review.
  *

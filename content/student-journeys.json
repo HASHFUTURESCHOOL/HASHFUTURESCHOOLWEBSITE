@@ -53,6 +53,603 @@
       "sourceLabel": "View Full Story Archive (Media, Awards & Events)",
       "featured": true,
       "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "akash-sidharth-milind-family",
+      "name": "Akash & Sidharth (Milind Family)",
+      "initials": "AS",
+      "age": "Ages 12 & 17 (Grades 7 & 12)",
+      "location": "Bengaluru, Karnataka, India",
+      "role": "Self-Directed Learners, Athletes & Young Builder",
+      "categories": ["Self-Directed Learning", "Sports & Wellbeing", "Family Transformation"],
+      "badge": "Bengaluru Family Story",
+      "headline": "From 3-hour commutes and silenced classrooms to state medals, 94% in Economics & a pitched startup",
+      "summary": "After switching through six schools, Bengaluru parents Milind and Twinkle took a leap of faith for their sons Sidharth and Akash. Four years later, Sidharth is a Karnataka state bronze medalist in rifle shooting, self-taught NIOS high scorer, and flashcard startup founder — while Akash thrives across seven sports with fearless curiosity.",
+      "photo": "images/journeys/milind-family-akash-sidharth.jpg",
+      "photoAlt": "The Milind Family — Akash, Sidharth, Twinkle, and Milind in Bengaluru",
+      "modalHero": "images/journeys/milind-transformation-banner.jpg",
+      "modalHeroAlt": "Illustrated transformation journey banner from long commutes to self-directed learning, sports, and entrepreneurship",
+      "keyOutcome": "4 years · 94% Econ · State Bronze",
+      "metrics": [
+        { "value": "4 Years", "label": "At Hash Future School" },
+        { "value": "94% / 90%", "label": "Economics & CS (NIOS)" },
+        { "value": "State Bronze", "label": "Rifle shooting (Karnataka)" },
+        { "value": "9 Sports", "label": "Explored across both boys" }
+      ],
+      "infographics": {
+        "title": "Transformation Snapshot",
+        "rings": [
+          { "percent": 94, "display": "94%", "label": "Economics", "sublabel": "NIOS · Self-taught", "color": "#FF4B4B" },
+          { "percent": 90, "display": "90%", "label": "Computer Science", "sublabel": "NIOS · Self-taught", "color": "#38BDF8" }
+        ],
+        "chipsLabel": "Sports Explored (Sidharth & Akash)",
+        "chips": ["Rifle Shooting", "Swimming", "Water Polo", "Tennis", "Football", "Badminton", "Table Tennis", "Pickleball", "Cricket"]
+      },
+      "quote": {
+        "text": "Other schools, teachers make statements. Hash Future School facilitators make conversations.",
+        "author": "Milind & Twinkle — Bengaluru"
+      },
+      "highlightsTitle": "Highlights & Real-World Impact",
+      "arc": {
+        "before": "Before Hash Future School, the Milind family had cycled through six schools in search of a healthy environment. Sidharth faced 3-hour daily commutes in dusty non-AC buses that triggered wheezing and asthma, felt shy and disconnected inside school walls, and had no space for passions. In 40-minute classrooms of nearly 30 students, Akash wasn't allowed to ask questions — leaving his parents exhausted from acting as late-night tutors.",
+        "turningPoint": "Even after already paying Sidharth's Grade 9 fees at a traditional school, Milind and Twinkle decided to take a calculated risk for 1–2 months after meeting a thriving learner family. In Akash's admission interview, he asked just one thing: \"Can I ask questions in class?\" Within two months, Sidharth began getting ready for class on his own and shifted from closed-off to open, responsible, and deeply engaged.",
+        "after": "Four years later, Sidharth (Grade 12) has mastered self-learning — scoring 94% in Economics and 90% in Computer Science through NIOS using past papers and mock tests, winning a Karnataka state bronze medal in rifle shooting, swimming 1–2 km daily, hosting webinars with NASA engineers, and pitching his own flashcard startup to investors in Kochi. Akash (Grade 7) researches independently, plays seven sports, and speaks with striking maturity. Even the parents say the school transformed them — carving out an hour every day for honest family conversations."
+      },
+      "timeline": [
+        {
+          "stage": "Before Joining",
+          "title": "Six Schools, Long Commutes & Burnout",
+          "detail": "Sidharth commuted 3 hours daily on dusty buses (worsening his asthma) and lost his spark at school. Akash couldn't ask questions in 40-minute classes, while parents scrambled on WhatsApp groups to teach exam portions overnight."
+        },
+        {
+          "stage": "The Leap of Faith",
+          "title": "Risking a Mid-Stream Switch at Grade 9",
+          "detail": "Despite having already paid Grade 9 fees elsewhere, Milind and Twinkle enrolled Sidharth and Akash — planning to try Hash Future School for a couple of months. Akash's very first question was: \"Can I ask questions in class?\""
+        },
+        {
+          "stage": "First Few Months",
+          "title": "From Shy & Closed-Off to Self-Driven",
+          "detail": "Facilitators replaced one-way statements with real conversations. Sidharth began getting ready independently, joining debates, organizing open mics and AI events, and taking genuine ownership of his day."
+        },
+        {
+          "stage": "Sports & Balance",
+          "title": "Winning Outside the Classroom",
+          "detail": "Flexible scheduling let Sidharth pursue rifle shooting — earning a Karnataka state bronze medal and qualifying for nationals — before taking up long-distance swimming, water polo, and tennis. Akash explored football, badminton, tennis, swimming, table tennis, pickleball, and cricket."
+        },
+        {
+          "stage": "Year 4 (Today)",
+          "title": "Self-Taught Academics, Startup Pitch & Stronger Family Bond",
+          "detail": "Sidharth scored 94% in Economics and 90% in Computer Science on NIOS exams completely self-taught, built a LinkedIn profile, and pitched a flashcard startup to investors in Kochi. Both boys hold confident conversations with adults of all ages, and the family spends at least an hour together daily."
+        }
+      ],
+      "highlights": [
+        "Academic Independence: Sidharth scored 94% in Economics and 90% in Computer Science (NIOS) through self-directed study with past papers, mock tests, and self-made flashcards — earning praise from his study-centre teacher",
+        "State-Level Athlete: Karnataka state bronze medalist in rifle shooting (qualified for nationals), plus club-level swimming golds learned with help from YouTube technique study",
+        "Builder & Speaker: Sidharth organized school events, open mics, and webinars (including inviting NASA engineers) and pitched a flashcard startup to investors in Kochi",
+        "12-Year-Old Perspective: Akash compared rigid school rules to a marker line that creates \"mental barriers,\" crediting Hash Future School with giving him the courage to step over it and grow"
+      ],
+      "videos": [
+        {
+          "label": "Watch Full Family Story (Bengaluru)",
+          "url": "https://youtu.be/5YbJTr0Daq4",
+          "platform": "YouTube"
+        }
+      ],
+      "featured": false,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "shreya-diya-soorej",
+      "name": "Shreya & Diya Soorej",
+      "initials": "SD",
+      "age": "Under 17 (Shreya, 13)",
+      "location": "Bengaluru, Karnataka, India",
+      "role": "Concept Bakery Co-Founders & IIT Bombay NEC Junior Finalist Team",
+      "categories": ["Young Entrepreneur", "Self-Directed Learning", "Family Transformation"],
+      "badge": "Bengaluru Family Story",
+      "headline": "From books taken away for rote exams to co-founding a concept bakery & IIT Bombay finals",
+      "summary": "In traditional school, Diya's reading books were taken away to prep for exams and Shreya's questions were shut down. After parents Anju Rajeev and Soorej P moved them to Hash Future School, the sisters built real-world projects — from solar energy calculations and stock market gamification to a concept bakery — with Shreya reaching the IIT Bombay E-Cell NEC Junior 2026 Finals.",
+      "photo": "images/soorej.jpg",
+      "photoAlt": "Shreya and Diya Soorej, Hash Future School learners in Bengaluru",
+      "modalHero": "images/journeys/soorej-transformation-banner.jpg",
+      "modalHeroAlt": "Illustrated transformation journey banner from locked textbooks to open reading, solar projects, concept bakery, and national finals",
+      "keyOutcome": "Concept Bakery · IIT Bombay Finalist",
+      "metrics": [
+        { "value": "IIT Bombay", "label": "NEC Junior 2026 Finals team" },
+        { "value": "Co-Founders", "label": "Concept bakery business" },
+        { "value": "Future Talks", "label": "On-stage panel speakers" },
+        { "value": "100% Applied", "label": "Project-based learning" }
+      ],
+      "infographics": {
+        "title": "Real-World Projects & Skills Built",
+        "chipsLabel": "Hands-On Pursuits (Shreya & Diya)",
+        "chips": [
+          "Solar Panel Energy Calculations",
+          "Concept Bakery Architecture",
+          "Stock Market Gamification",
+          "Pricing & Location Density",
+          "Customer Retention Strategy",
+          "Deep Practical Research",
+          "Creative Presentation Design",
+          "Panel Public Speaking"
+        ]
+      },
+      "quote": {
+        "text": "In traditional school, you learn line by line just to write an exam and forget it the next day. At Hash Future School, we learn how to research, build real projects, and apply knowledge in real life.",
+        "author": "Shreya Soorej — Bengaluru"
+      },
+      "highlightsTitle": "Highlights & Real-World Impact",
+      "arc": {
+        "before": "In traditional school, Diya had her beloved reading books taken away so she would study for exams she had no interest in, while Shreya's curious questions were shut down. Learning meant memorizing line by line only to forget it after the test.",
+        "turningPoint": "Parents Anju Rajeev and Soorej P (a tech executive in Bengaluru) chose Hash Future School to restore their daughters' love for reading and inquiry — backed by flexible, empathetic mentor support even during health emergencies.",
+        "after": "Today, both sisters thrive through practical research and application-based learning. They co-founded a concept bakery business, tackled solar panel energy calculations and stock market gamification, spoke on a Future Talks panel, and Shreya represented Hash Future School on the IIT Bombay E-Cell NEC Junior 2026 Finals team."
+      },
+      "timeline": [
+        {
+          "stage": "Before Joining",
+          "title": "Books Taken Away & Questions Shut Down",
+          "detail": "Diya's reading was restricted to make way for rote exam preparation, while Shreya's curiosity and questions were discouraged inside textbook-first classrooms."
+        },
+        {
+          "stage": "Turning Point",
+          "title": "Restoring the Joy of Reading & Inquiry",
+          "detail": "Anju Rajeev and Soorej P moved both daughters to Hash Future School, replacing exam anxiety with personalized mentor support — even staying flexible during health emergencies."
+        },
+        {
+          "stage": "Hands-On Projects",
+          "title": "Learning Through Real-World Problems",
+          "detail": "Instead of memorizing textbook chapters, Shreya and Diya dove into solar panel energy calculation projects, stock market gamification, practical research, and creative presentation design."
+        },
+        {
+          "stage": "Today · National Stage",
+          "title": "Bakery Co-Founders, Panelists & IIT Bombay Finals",
+          "detail": "The sisters co-founded a concept bakery analyzing location density, pricing, and customer retention, shared their journey on a Future Talks panel, and Shreya joined the IIT Bombay E-Cell NEC Junior 2026 Finals team."
+        }
+      ],
+      "highlights": [
+        "IIT Bombay NEC Junior 2026: Shreya represented Hash Future School on the finalist team at E-Cell IIT Bombay alongside Ehan Backer, Fathima Farhana P.S, Ruhan Rajesh & Naina Kozhisseri",
+        "Concept Bakery Co-Founders: Built a concept bakery business plan analyzing location density, pricing strategy, and customer retention — and presented live on a Future Talks panel",
+        "Applied Real-World Learning: Replaced rote memorization with solar panel energy calculations, stock market gamification, deep topic research, and creative presentation design",
+        "Parent Perspective: \"The world is moving too fast for traditional textbooks. At Hash Future School, my kids learn how to pick up any topic, research it deeply, and present it practically.\" — Soorej P"
+      ],
+      "videos": [
+        {
+          "label": "Watch Full Family Story (Bengaluru)",
+          "url": "https://youtu.be/vXlM3BPQ8LA",
+          "platform": "YouTube"
+        }
+      ],
+      "featured": false,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "kendra-subin",
+      "name": "Kendra Subin",
+      "initials": "KS",
+      "age": "Under 17",
+      "location": "Bengaluru, Karnataka, India",
+      "role": "Learning Centre Lead (The Inclusion Movement) & Freelance Web Designer",
+      "categories": ["Social Impact", "Self-Directed Learning", "Young Entrepreneur"],
+      "badge": "Bengaluru Changemaker",
+      "headline": "From boxed-in classrooms to freelancing & managing a 25–30 student inclusive learning centre",
+      "summary": "After leaving rigid, memorization-heavy schooling, Kendra built real-world web & AI skills, earned independent income through paid freelancing, and stepped up to manage a learning centre for 25–30 students — including deaf and physically disabled learners — with The Inclusion Movement, developing curriculum and teaching English & Mathematics.",
+      "photo": "images/kendra.jpg",
+      "photoAlt": "Portrait of Kendra Subin, Hash Future School learner in Bengaluru",
+      "modalHero": "images/journeys/kendra-transformation-banner.jpg",
+      "modalHeroAlt": "Illustrated transformation journey banner from rigid classrooms to freelance creation and leading an inclusive learning centre",
+      "keyOutcome": "25–30 Students Led · NGO Impact",
+      "metrics": [
+        { "value": "25–30", "label": "Students at learning centre" },
+        { "value": "Centre Lead", "label": "The Inclusion Movement" },
+        { "value": "Freelancer", "label": "Paid web content projects" },
+        { "value": "Red-Black", "label": "Taekwondo belt earned" }
+      ],
+      "infographics": {
+        "title": "Leadership, Skills & Real-World Impact",
+        "chipsLabel": "What Kendra Builds & Leads Today",
+        "chips": [
+          "Managing 25–30 Learners",
+          "Volunteer Coordination",
+          "POC Liaison & Operations",
+          "Curriculum Development",
+          "English & Math Lesson Planning",
+          "Sign Language Learning",
+          "Paid Web Content Freelancing",
+          "AI Tools & Presentation Design",
+          "Public Speaking (Future Talks)",
+          "Taekwondo (Red-Black Belt)"
+        ]
+      },
+      "quote": {
+        "text": "In mainstream school, I felt boxed in without freedom. At Hash Future School, learning starts with conversations and builds into real projects. It gives you the freedom to choose while building practical skills you actually use.",
+        "author": "Kendra Subin — Bengaluru"
+      },
+      "highlightsTitle": "Highlights & Real-World Impact",
+      "arc": {
+        "before": "In mainstream school, Kendra felt boxed in by rigid schedules, passive lectures, and memorization-heavy curricula — with little freedom to explore her strengths or apply what she learned.",
+        "turningPoint": "Joining Hash Future School (alongside NIOS) replaced one-way lectures with interactive conversations, practical web & AI tools, regular Open House presentations, and learning that genuinely fits around family life and well-being.",
+        "after": "Today, Kendra earns independent income through paid web content freelancing (funding her own smartphone and supplies), speaks on Future Talks panels, trains in Taekwondo (Red-Black Belt), and — this academic year — manages an inclusive learning centre of 25–30 deaf and physically disabled students with The Inclusion Movement, developing the curriculum and planning English & Mathematics lessons."
+      },
+      "timeline": [
+        {
+          "stage": "Before Joining",
+          "title": "Feeling Boxed In by Rigid Schooling",
+          "detail": "Constrained by strict schedules and memorization-heavy syllabi, Kendra wanted an environment built on curiosity, flexibility, and practical life skills."
+        },
+        {
+          "stage": "Turning Point",
+          "title": "Conversations, Open House & Flexibility",
+          "detail": "At Hash Future School + NIOS, discussion blocks and Open House presentations helped her build natural articulation, confidence, and mastery of web & AI tools — fitting learning naturally around family life."
+        },
+        {
+          "stage": "Financial Autonomy",
+          "title": "Paid Web Content Freelancing & Stage",
+          "detail": "She turned digital skills into paid freelance web content projects — funding her own smartphone and personal supplies — and took the stage for a Fireside Chat at Future Talks."
+        },
+        {
+          "stage": "This Academic Year",
+          "title": "Managing an Inclusive Learning Centre",
+          "detail": "Volunteering with The Inclusion Movement, Kendra took charge of managing a learning centre with around 25–30 students — including deaf and physically disabled learners — coordinating with the centre's POC, managing volunteers, and running overall centre activities."
+        },
+        {
+          "stage": "Today · Curriculum & Future",
+          "title": "Designing Lessons & Aiming for Psychology",
+          "detail": "While teaching English and Mathematics, she develops the curriculum and plans lessons for the students, learns sign language, holds a Taekwondo Red-Black Belt, and works toward becoming a Clinical Psychologist."
+        }
+      ],
+      "highlights": [
+        "The Inclusion Movement (Centre Lead): Manages a learning centre of around 25–30 students — including deaf and physically disabled students — coordinating with the centre's POC, leading volunteers, and overseeing daily activities",
+        "Curriculum & Lesson Planning: Actively develops curriculum and plans English and Mathematics lessons tailored for inclusive learners while learning sign language",
+        "Freelance Web Creator: Earns independent income through paid web content projects, funding her own smartphone and personal supplies — featured in a Future Talks Fireside Chat",
+        "Parent Perspective: \"When I attended Hash Future School's Open House presentations, I was amazed at how well Kendra articulated her thoughts.\" — Subin, Kendra's Father"
+      ],
+      "videos": [
+        {
+          "label": "Watch Full Family Story (Bengaluru)",
+          "url": "https://youtu.be/KD-LeHosAQE",
+          "platform": "YouTube"
+        }
+      ],
+      "featured": false,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "razal-shezil-shailaj",
+      "name": "Muhammed Razal & Shezil Shailaj",
+      "initials": "RS",
+      "age": "Age 11 (Shezil) & Razal",
+      "location": "Bengaluru, Karnataka, India",
+      "role": "YouTube Creator, AI Power Users & Future Talks Speakers",
+      "categories": ["Coding & Tech", "Young Entrepreneur", "Family Transformation"],
+      "badge": "Bengaluru Family Story",
+      "headline": "Shattering the \"online school kills social skills\" myth — 600+ YouTube subs, self-funded laptop & 60% faster data workflows",
+      "summary": "When relocating to Bengaluru, parents Shailaj M.K. and Thasni V. faced steep private school donation demands and daily traffic jams. Choosing Hash Future School turned screen time into real-world creation: Razal digitizes commercial exhibition data (cutting workloads by 60%), while 11-year-old Shezil built a 600+ subscriber YouTube channel, saved for his own laptop, and presented to 60+ peers and adults.",
+      "photo": "images/shailaj.jpg",
+      "photoAlt": "Muhammed Razal and Shezil Shailaj, Hash Future School learners in Bengaluru",
+      "modalHero": "images/journeys/shailaj-transformation-banner.jpg",
+      "modalHeroAlt": "Illustrated transformation journey banner from traffic jams and isolation myths to collaboration, AI workflows, YouTube creation, and a self-funded laptop",
+      "keyOutcome": "600+ Subs · 60% Faster Workflows",
+      "metrics": [
+        { "value": "60%", "label": "Admin workload reduced (Razal)" },
+        { "value": "600+", "label": "YouTube channel subscribers" },
+        { "value": "Age 11", "label": "Self-funded laptop plan" },
+        { "value": "60+", "label": "Audience at public speaking" }
+      ],
+      "infographics": {
+        "title": "Measured Impact & Applied Skills",
+        "rings": [
+          { "percent": 60, "display": "60%", "label": "Workload Cut", "sublabel": "Multi-district data sorting", "color": "#10B981" }
+        ],
+        "chipsLabel": "Skills & Pursuits (Razal & Shezil)",
+        "chips": [
+          "Commercial Data Sorting",
+          "ChatGPT / Gemini / DeepSeek",
+          "Self-Funded Savings Plan",
+          "YouTube Content Creation",
+          "Canva Graphic Design",
+          "Public Speaking",
+          "Community Management",
+          "Basketball Tactics"
+        ]
+      },
+      "quote": {
+        "text": "If you give someone money, it lasts until it's spent. But if you introduce them to a future-ready educational system, they will remember and thank you every single day.",
+        "author": "Shailaj M.K. — Father, Bengaluru"
+      },
+      "highlightsTitle": "Highlights & Real-World Impact",
+      "arc": {
+        "before": "When relocating to Bengaluru, parents Shailaj M.K. and Thasni V. encountered steep non-refundable private school donation demands, unviable traffic jams, and widespread skepticism that online school would hurt their sons' social skills.",
+        "turningPoint": "Choosing Hash Future School replaced rigid textbook memorization and strict lectures with interactive mentorship, AI workflows (ChatGPT, Gemini, DeepSeek), financial literacy, and meaningful community collaboration.",
+        "after": "Today, both brothers shatter the isolation stereotype — growing socially confident, expressive, and resourceful. Razal digitizes multi-district commercial exhibition data (cutting workloads by 60%), while 11-year-old Shezil runs a 600+ subscriber YouTube channel, built a self-funded laptop savings plan, and delivers life-skills talks to 60+ peers and adults."
+      },
+      "timeline": [
+        {
+          "stage": "Before Joining",
+          "title": "Relocation, Traffic Jams & Donation Demands",
+          "detail": "Moving to Bengaluru meant facing steep non-refundable school donations, long traffic commutes, and the common fear that online learning would isolate the boys."
+        },
+        {
+          "stage": "Turning Point",
+          "title": "Turning Screen Time into Meaningful Creation",
+          "detail": "Hash Future School replaced passive textbook memorization with interactive mentorship, live discussions, financial literacy, and daily AI tool fluency (ChatGPT, Gemini, DeepSeek)."
+        },
+        {
+          "stage": "Applied Skills",
+          "title": "Commercial Data Sorting & YouTube Channel",
+          "detail": "Razal began digitizing multi-district commercial exhibition data — cutting administrative workloads by 60% — while Shezil launched a 600+ subscriber YouTube channel and mastered Canva design."
+        },
+        {
+          "stage": "Today · Confidence & Stage",
+          "title": "Self-Funded Laptop Plan & Public Speaking Winner",
+          "detail": "At just 11, Shezil created a self-funded savings plan through community earnings to buy his own laptop, delivered life-skills talks to 60+ peers and adults, and was featured as a Future Talks Masterclass speaker."
+        }
+      ],
+      "highlights": [
+        "Commercial Data Impact (Razal): Digitizes multi-district commercial exhibition data for real companies, reducing administrative workloads by 60%",
+        "Self-Funded Laptop at Age 11 (Shezil): Built a financial literacy and savings plan from community earnings to fund his own laptop independently",
+        "YouTube & AI Power User: Runs a 600+ subscriber YouTube channel and works fluency across ChatGPT, Gemini, DeepSeek, and Canva graphic design",
+        "Public Speaking Winner: Delivered life-skills presentations to 60+ peers and adults — earning top recognition and a Future Talks Masterclass spot"
+      ],
+      "videos": [
+        {
+          "label": "Watch Full Family Story (Bengaluru)",
+          "url": "https://www.youtube.com/watch?v=wCy_8tcwgZo",
+          "platform": "YouTube"
+        }
+      ],
+      "featured": false,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "aydin-amen",
+      "name": "Aydin Amen & Family",
+      "initials": "AA",
+      "age": "FutureTalk Guest",
+      "location": "Hash Future School Community",
+      "role": "Self-Directed Learner & FutureTalk Speaker",
+      "categories": ["Self-Directed Learning", "Family Transformation", "Global Impact"],
+      "badge": "FutureTalk Story",
+      "headline": "Rethinking learning beyond textbooks — curiosity, self-learning & growing together as a family",
+      "summary": "In a candid FutureTalk conversation with Mr. Shihabudheen, Aydin Amen and his parents Ameen Nafis and Sabwa Nafis share how choosing a flexible, interest-driven environment sparked self-learning, independent exploration at home, and a mindset of continually learning, unlearning, and relearning.",
+      "photo": "images/journeys/aydin-amen.jpg",
+      "photoAlt": "Aydin Amen and his family with Mr. Shihabudheen on the FutureTalk stage",
+      "modalHero": "images/journeys/aydin-transformation-banner.jpg",
+      "modalHeroAlt": "Illustrated transformation journey banner from a rigid textbook wall to learn-unlearn-relearn curiosity, exploration, and growth",
+      "keyOutcome": "FutureTalk Feature · Self-Learner",
+      "metrics": [
+        { "value": "FutureTalk", "label": "On-stage family feature" },
+        { "value": "Self-Led", "label": "Independent exploration" },
+        { "value": "3 Pillars", "label": "Learn · Unlearn · Relearn" },
+        { "value": "Family-First", "label": "Parents growing alongside" }
+      ],
+      "infographics": {
+        "title": "Learning Philosophy in Action",
+        "chipsLabel": "Core Themes from Aydin's FutureTalk",
+        "chips": [
+          "Interest-Driven Learning",
+          "Independent Exploration",
+          "Beyond Textbooks",
+          "Learn · Unlearn · Relearn",
+          "Speak · Sing · Inspire",
+          "Lifelong Curiosity",
+          "Family Collaboration"
+        ]
+      },
+      "quote": {
+        "text": "Learning is not about reaching an endpoint. It is about continuing to explore, question, discover, and grow.",
+        "author": "Aydin Amen & Family — FutureTalk by Hash Future School"
+      },
+      "highlightsTitle": "Highlights & Key Takeaways",
+      "arc": {
+        "before": "Every family has a reason behind rethinking traditional education. Aydin's parents, Ameen Nafis and Sabwa Nafis, wanted a learning space that could adapt to curiosity instead of treating schooling as a rigid, fixed endpoint.",
+        "turningPoint": "Choosing a flexible, interest-driven environment at Hash Future School gave Aydin room to follow genuine curiosity — encouraging independent exploration at home rather than limiting growth to textbook chapters.",
+        "after": "Today, Aydin and his family share their reflections on the FutureTalk stage alongside Mr. Shihabudheen — reminding learners, parents, and educators alike to keep learning, unlearning, and relearning together as the world evolves."
+      },
+      "timeline": [
+        {
+          "stage": "The Question",
+          "title": "Rethinking Traditional Learning",
+          "detail": "Parents Ameen Nafis and Sabwa Nafis looked for an environment where education could be more flexible, joyful, and genuinely interest-driven."
+        },
+        {
+          "stage": "The Shift",
+          "title": "Curiosity & Self-Learning at Home",
+          "detail": "At Hash Future School, learning moved beyond textbooks and classroom walls into self-directed exploration and asking meaningful questions."
+        },
+        {
+          "stage": "Mindset",
+          "title": "Learn, Unlearn & Relearn",
+          "detail": "Together as a family, Aydin and his parents embraced the idea that education keeps evolving — and everyone grows continuously with the changing world."
+        },
+        {
+          "stage": "On Stage",
+          "title": "Featured on FutureTalk",
+          "detail": "Aydin, Ameen, and Sabwa joined Mr. Shihabudheen on FutureTalk to share honest perspectives on student growth, holistic learning, and young voices making an impact."
+        }
+      ],
+      "highlights": [
+        "FutureTalk Feature: Candid on-stage family conversation with Aydin Amen, Ameen Nafis, Sabwa Nafis, and Mr. Shihabudheen",
+        "Self-Directed Growth: Independent exploration and curiosity at home that extends far beyond textbooks and classrooms",
+        "Evolving Mindset: Highlights why learners, parents, and educators must keep learning, unlearning, and relearning together",
+        "Young Voices, Big Impact: Showcases how flexible, holistic learning nurtures expression, confidence, and lifelong discovery"
+      ],
+      "videos": [
+        {
+          "label": "Watch FutureTalk (14 min)",
+          "url": "https://youtu.be/eh_D2CJ-dsE",
+          "platform": "YouTube"
+        }
+      ],
+      "featured": false,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "ehan-backer-nanma-nafeessa",
+      "name": "Ehan Backer & Nanma Nafeessa",
+      "initials": "EN",
+      "age": "4 Years at Hash Future",
+      "location": "Palakkad, Kerala, India",
+      "role": "Speedcuber, Marathon Runners & IIT Bombay NEC Junior Finalist Team",
+      "categories": ["Sports & Wellbeing", "Self-Directed Learning", "Family Transformation"],
+      "badge": "FutureTalk · Palakkad",
+      "headline": "From rote math drills and exam stress to 25-second speedcubing, marathons & IIT Bombay finals",
+      "summary": "In 4th grade, Ehan resisted memorizing multiplication tables despite grasping the logic. Four years after parents Mr. Bijumon K and Dr. Shabana CN chose Hash Future School, Ehan solves a 3×3 Rubik's Cube in 25 seconds and joined the IIT Bombay E-Cell NEC Junior 2026 Finals team — while both siblings run marathons across Kerala & Tamil Nadu and own daily household responsibilities.",
+      "photo": "images/backer.jpg",
+      "photoAlt": "Ehan Backer and Nanma Nafeessa, Hash Future School learners from Palakkad",
+      "modalHero": "images/journeys/backer-transformation-banner.jpg",
+      "modalHeroAlt": "Illustrated transformation journey banner from exam stress to 25-second speedcubing, marathon running, reading, and national finals",
+      "keyOutcome": "25s Cube · Marathons · IIT Bombay",
+      "metrics": [
+        { "value": "25 sec", "label": "3×3 Rubik's Cube solve" },
+        { "value": "4 Years", "label": "Zero homework stress" },
+        { "value": "IIT Bombay", "label": "NEC Junior 2026 Finals" },
+        { "value": "2 States", "label": "Marathons (KL & TN)" }
+      ],
+      "infographics": {
+        "title": "Growth Across Mind, Body & Life Skills",
+        "chipsLabel": "Strengths & Real-World Habits (Ehan & Nanma)",
+        "chips": [
+          "25s Rubik's Cube Speedcubing",
+          "IIT Bombay NEC Junior 2026",
+          "Kerala & TN Marathons",
+          "Reclaimed Self-Directed Reading",
+          "Analytical Problem Solving",
+          "Daily Household Ownership",
+          "FutureTalk Stage Speakers",
+          "Zero Exam Panic"
+        ]
+      },
+      "quote": {
+        "text": "What society needs to eliminate in education is exam stress and the toxic race for 1st place. True learning isn't memorizing formulas; it's about solving real-world problems.",
+        "author": "Mr. Bijumon K — Father & Entrepreneur, Palakkad"
+      },
+      "highlightsTitle": "Highlights & Real-World Impact",
+      "arc": {
+        "before": "In 4th grade, Ehan resisted memorizing multiplication tables even though he understood the logic — creating friction under rigid exam systems. Daily commute exhaustion and pressure to chase ranks turned learning into stress.",
+        "turningPoint": "Parents Mr. Bijumon K and Dr. Shabana CN stayed patient despite two years of societal questions about board exams, shifting Ehan and Nanma to Hash Future School's peaceful, self-driven environment.",
+        "after": "Four years in, even once-anxious grandparents recommend Hash Future School. Ehan solves a 3×3 Rubik's Cube in 25 seconds and joined the IIT Bombay E-Cell NEC Junior 2026 Finals team, both siblings run marathons across Kerala & Tamil Nadu, read independently, and take real ownership of household chores."
+      },
+      "timeline": [
+        {
+          "stage": "Before Joining",
+          "title": "Friction with Static Rote Drills",
+          "detail": "In 4th grade, Ehan grasped math logic easily yet pushed back against rote multiplication drills, while the family wanted freedom from exam panic and commute exhaustion."
+        },
+        {
+          "stage": "Years 1–2",
+          "title": "Choosing Patience Over Peer Pressure",
+          "detail": "For the first two years, society constantly questioned board exams. Mr. Bijumon and Dr. Shabana trusted the process and kept their children's wellbeing first."
+        },
+        {
+          "stage": "Breakthrough",
+          "title": "Speedcubing, Reading & Real-Life Ownership",
+          "detail": "With homework stress gone, Ehan mastered solving a 3×3 Rubik's Cube in 25 seconds, both kids reclaimed self-directed reading, took on household responsibilities, and trained for marathons across Kerala and Tamil Nadu."
+        },
+        {
+          "stage": "Year 4 · Today",
+          "title": "IIT Bombay Finals & FutureTalk Stage",
+          "detail": "Ehan represented Hash Future School on the IIT Bombay E-Cell NEC Junior 2026 Finals team, and the family shared their honest 4-year journey on FutureTalk — inspiring even once-skeptical relatives."
+        }
+      ],
+      "highlights": [
+        "25-Second Problem Solver: Ehan solves a 3×3 Rubik's Cube in 25 seconds — showcasing spatial and logical reasoning far beyond static rote drills",
+        "IIT Bombay NEC Junior 2026: Ehan represented Hash Future School on the finalist team alongside Fathima Farhana P.S, Ruhan Rajesh, Naina Kozhisseri & Shreya Soorej",
+        "Marathon Endurance & Reading: Both Ehan and Nanma are active marathon runners across Kerala & Tamil Nadu with a reclaimed love for self-directed reading",
+        "Family & Grandparents Won Over: \"Now four years in, even grandmothers who were once anxious are recommending Hash Future School to others.\" — Mr. Bijumon K"
+      ],
+      "videos": [
+        {
+          "label": "Watch FutureTalk (24 min)",
+          "url": "https://youtu.be/4ZqdtznZZbo",
+          "platform": "YouTube"
+        }
+      ],
+      "featured": false,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "fatima-dua-salam",
+      "name": "Fatima Dua Salam",
+      "initials": "FD",
+      "age": "Young Entrepreneur",
+      "location": "Kannur / Perumbavoor, Kerala",
+      "role": "Craft & Art Instructor, Bracelet Entrepreneur & FutureTalk Speaker",
+      "categories": ["Young Entrepreneur", "Self-Directed Learning", "Family Transformation"],
+      "badge": "FutureTalk · Kerala",
+      "headline": "From bored in one-speed classrooms to teaching peer craft workshops & running a bracelet micro-business",
+      "summary": "As a fast learner, Fatima finished worksheets in minutes and grew restless waiting for whole-class drills. With her mother Dr. Salma choosing Hash Future School's co-learning model, Fatima now advances at her own pace, teaches craft & art workshops to peers, sells handcrafted bracelets, and speaks articulately on the FutureTalk stage.",
+      "photo": "images/salam.jpg",
+      "photoAlt": "Fatima Dua Salam, Hash Future School learner and young entrepreneur",
+      "modalHero": "images/journeys/fatima-dua-transformation-banner.jpg",
+      "modalHeroAlt": "Illustrated transformation journey banner from uniform-speed classrooms to handcrafted bracelets, art instruction, and confident friendships",
+      "keyOutcome": "Craft Instructor · Micro-Business",
+      "metrics": [
+        { "value": "Own Pace", "label": "Personalized fast learning" },
+        { "value": "Founder", "label": "Handcrafted bracelet shop" },
+        { "value": "Instructor", "label": "Peer craft & art workshops" },
+        { "value": "FutureTalk", "label": "On-stage family feature" }
+      ],
+      "infographics": {
+        "title": "Creativity, Co-Learning & Ownership",
+        "chipsLabel": "Strengths & Real-World Pursuits",
+        "chips": [
+          "Handcrafted Bracelet Business",
+          "Self-Taught Craft Instructor",
+          "Fast-Paced Learning",
+          "Peer Mentoring",
+          "Creative Journaling",
+          "Multi-Regional Friendships",
+          "Household Responsibility",
+          "Confident Articulation"
+        ]
+      },
+      "quote": {
+        "text": "I studied for 25 years to become a doctor. But when I look around, career success isn't about sitting in a classroom for 12 hours — it's about standing on your own feet with total confidence.",
+        "author": "Dr. Salma — Mother & Medical Doctor"
+      },
+      "highlightsTitle": "Highlights & Real-World Impact",
+      "arc": {
+        "before": "An exceptionally fast learner, Fatima finished worksheets in minutes and grew bored and restless in standard classrooms where everyone was forced to move at the exact same tempo.",
+        "turningPoint": "Her mother, Dr. Salma, chose Hash Future School's co-learning and co-creating model — replacing rigid drills and homework panic with autonomous, project-first learning guided by mentors and Mr. Shihabudheen.",
+        "after": "Today, Fatima moves rapidly through core modules, teaches craft and art workshops to peers, crafts and sells custom bracelets, builds friendships across regions, manages her own day confidently, and shares her journey on FutureTalk."
+      },
+      "timeline": [
+        {
+          "stage": "Before Joining",
+          "title": "Fast Learner Held Back by Uniform Pace",
+          "detail": "Finishing worksheets in minutes left Fatima bored and restless inside one-speed classrooms built for fixed-seat drills."
+        },
+        {
+          "stage": "Turning Point",
+          "title": "Co-Learning & Co-Creating at Her Own Tempo",
+          "detail": "Dr. Salma moved Fatima to Hash Future School, swapping rigid teaching and homework stress for flexible, personalized exploration."
+        },
+        {
+          "stage": "Creator & Teacher",
+          "title": "Craft Workshops & Bracelet Micro-Business",
+          "detail": "With time reclaimed, Fatima began teaching peer craft and art workshops, journaling creatively, and handcrafting & selling custom bracelets."
+        },
+        {
+          "stage": "Today · FutureTalk",
+          "title": "Standing on Her Own Feet with Confidence",
+          "detail": "Building multi-regional friendships and managing her own day articulately, Fatima and Dr. Salma shared their story on FutureTalk by Hash Future School."
+        }
+      ],
+      "highlights": [
+        "100% Personalized Pace: Advances quickly through core modules without waiting for whole-class drills or getting restless in fixed seats",
+        "Early Entrepreneurship: Handcrafts and sells custom bracelets, gaining real-world experience in craft, pricing, value, and customer sales",
+        "Self-Taught Craft Instructor: Teaches art and craft workshops to peers while nurturing creative journaling and household responsibility",
+        "Mother's Pride: \"I show them how articulately she speaks, how fast she picks up skills, and how confidently she manages her own day.\" — Dr. Salma"
+      ],
+      "videos": [
+        {
+          "label": "Watch FutureTalk (18 min)",
+          "url": "https://youtu.be/4EDTQuHtnBM",
+          "platform": "YouTube"
+        }
+      ],
+      "featured": false,
+      "publishedAt": "2027-01-01"
     }
   ]
 }

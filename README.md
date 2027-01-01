@@ -508,7 +508,7 @@ anything. If the Future Assist dev server starts returning 404s for routes that
 exist (`/api/health`, `/login`), move its `.next` directory aside and start it
 again — that is a stale dev cache, not a code problem.
 
-### 12. IJEC 2026 team registration — the `#register` form on `/ijec`
+### 12. IJEC 2027 team registration — the `#register` form on `/ijec`
 
 The International Junior Entrepreneurship Challenge (IJEC) page carries its own
 registration form at [#register](ijec.html). Like School Connect, the entry is
@@ -605,7 +605,7 @@ The project now runs **11**:
 | `api/auth/[action].js` | login, logout, session |
 | `api/cron/[...slug].js` | the weekly blog + newsletter jobs |
 | `api/health.js` | liveness and a database check |
-| `api/ijec-register.js` | IJEC 2026 team registrations |
+| `api/ijec-register.js` | IJEC 2027 team registrations |
 | `api/join.js` | team applications |
 | `api/newsletter/[action].js` | subscribe and unsubscribe (merged) |
 | `api/school-connect.js` | the IIT Madras School Connect registration + student photo |
@@ -651,7 +651,7 @@ on its `view` segment — or free a slot by merging another pair.
 
 **The menu is grouped, not flattened.** Ten links in a row read as a wall, so
 the navigation is now two flagship programmes (IIT Madras School Connect and
-IJEC 2026, both kept as pills) plus four groups — Programmes, School,
+IJEC 2027, both kept as pills) plus four groups — Programmes, School,
 Admissions, About — a search button and the booking CTA. The group links are
 real `<a>` elements in the markup, so crawlers and no-JavaScript visitors still
 see the whole menu; JavaScript only adds the hover/click behaviour

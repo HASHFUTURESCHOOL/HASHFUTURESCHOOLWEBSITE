@@ -4202,7 +4202,7 @@ ul.gl-prose {
 
 /* ============================================
    Homepage IJEC band — International Junior Entrepreneurship Challenge
-   A direct route into IJEC 2026 from the homepage. It sits directly above the
+   A direct route into IJEC 2027 from the homepage. It sits directly above the
    IIT Madras partnership band and uses the challenge's own purple, so the two
    credential bands read as separate things rather than one wall of badges.
    ============================================ */
@@ -4767,5 +4767,117 @@ ul.gl-prose {
     .hero-fee-chip {
         font-size: 0.82rem;
         line-height: 1.5;
+    }
+}
+
+/* ============================================
+   THREE.JS PROGRESSIVE ENHANCEMENTS
+   ============================================ */
+.three-canvas {
+    display: block;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.three-hero-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    opacity: 0.9;
+}
+
+.globe-showcase {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 8px auto 28px;
+}
+
+.globe-stage {
+    position: relative;
+    width: 100%;
+    max-width: 560px;
+    height: 410px;
+    border-radius: var(--radius-xl);
+    background: radial-gradient(circle at 50% 48%, rgba(59, 130, 246, 0.08) 0%, rgba(255, 75, 75, 0.04) 45%, transparent 72%);
+}
+
+.three-globe-canvas {
+    width: 100%;
+    height: 100%;
+    touch-action: pan-y;
+}
+
+.globe-tooltip {
+    position: absolute;
+    left: 0;
+    top: 0;
+    transform: translate(-50%, -100%);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 150ms ease, transform 150ms ease;
+    background: rgba(15, 23, 42, 0.94);
+    color: #FFFFFF;
+    padding: 7px 12px;
+    border-radius: var(--radius-md);
+    font-size: 0.82rem;
+    line-height: 1.25;
+    white-space: nowrap;
+    box-shadow: var(--shadow-lg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    z-index: 4;
+}
+
+.globe-tooltip.is-visible {
+    opacity: 1;
+    transform: translate(-50%, calc(-100% - 6px));
+}
+
+.globe-tooltip strong {
+    font-weight: 700;
+    font-size: 0.86rem;
+}
+
+.globe-tooltip span {
+    color: #93C5FD;
+    font-size: 0.72rem;
+    font-weight: 500;
+}
+
+.globe-hint {
+    margin: 4px 0 0;
+    font-size: 0.84rem;
+    color: var(--text-light);
+    text-align: center;
+}
+
+.three-cta-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.85;
+}
+
+#newsletter > .container {
+    position: relative;
+    z-index: 1;
+}
+
+@media (max-width: 768px) {
+    .globe-stage {
+        height: 310px;
+        max-width: 360px;
+    }
+
+    .globe-hint {
+        font-size: 0.78rem;
     }
 }
