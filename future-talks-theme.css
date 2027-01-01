@@ -1,0 +1,660 @@
+/* ============================================
+   Future Talks — "Studio Mist & Cobalt-Teal" Light Theme
+   Distinct editorial light palette paired with midnight-indigo caricature plates
+   ============================================ */
+
+:root {
+    --ft-primary: #2563EB;
+    --ft-primary-dark: #1D4ED8;
+    --ft-primary-light: #4F46E5;
+    --ft-gradient: linear-gradient(135deg, #4F46E5 0%, #2563EB 52%, #06B6D4 100%);
+    --ft-bg: #F7F9FC;
+    --ft-bg-soft: #EEF3FA;
+    --ft-bg-card: #FFFFFF;
+    --ft-plate: #0C1428;
+    --ft-border: rgba(15, 23, 42, 0.09);
+    --ft-border-strong: rgba(15, 23, 42, 0.16);
+    --ft-ink: #0B132B;
+    --ft-text: #334155;
+    --ft-text-dim: #64748B;
+    --ft-white: #0B132B;
+    --ft-accent-yellow: #D97706;
+    --ft-accent-green: #059669;
+    --ft-accent-blue: #2563EB;
+    --ft-accent-purple: #4F46E5;
+    --ft-shadow: 0 20px 50px -24px rgba(15, 23, 42, 0.14);
+    --ft-shadow-plate: 0 28px 64px -26px rgba(12, 20, 40, 0.4);
+}
+
+body {
+    background: var(--ft-bg) !important;
+    color: var(--ft-text) !important;
+}
+
+h1, h2, h3, h4, h5, strong {
+    color: var(--ft-ink);
+}
+
+.grad {
+    background: var(--ft-gradient) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    color: transparent !important;
+}
+
+.ft-eyebrow {
+    color: var(--ft-primary-light) !important;
+    background: rgba(79, 70, 229, 0.08) !important;
+    border: 1px solid rgba(79, 70, 229, 0.2) !important;
+}
+
+.ft-eyebrow::before {
+    background: var(--ft-gradient) !important;
+}
+
+.ft-section-head h2 {
+    color: var(--ft-ink) !important;
+}
+
+.ft-section-head p {
+    color: var(--ft-text-dim) !important;
+}
+
+/* ---- Buttons ---- */
+.ft-btn-primary {
+    background: var(--ft-gradient) !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 14px 30px -10px rgba(37, 99, 235, 0.42) !important;
+}
+
+.ft-btn-primary:hover {
+    box-shadow: 0 20px 36px -12px rgba(79, 70, 229, 0.5) !important;
+}
+
+.ft-btn-ghost {
+    background: #FFFFFF !important;
+    color: var(--ft-ink) !important;
+    border: 1px solid var(--ft-border-strong) !important;
+    box-shadow: 0 4px 14px -8px rgba(15, 23, 42, 0.14);
+}
+
+.ft-btn-ghost:hover {
+    background: #EFF6FF !important;
+    border-color: rgba(37, 99, 235, 0.35) !important;
+    color: var(--ft-primary) !important;
+}
+
+.ft-btn-ijec {
+    background: linear-gradient(135deg, #E63B3B 0%, #F96B40 55%, #F59E0B 100%) !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 12px 26px -10px rgba(230, 59, 59, 0.42) !important;
+}
+
+/* ---- Top Navigation Bar (IJEC pill style on cool frosted mist) ---- */
+.ft-nav {
+    padding: 16px 0 !important;
+    background: transparent !important;
+    border-bottom: 1px solid transparent !important;
+    transition: background 0.25s ease, border-color 0.25s ease, padding 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ft-nav.scrolled {
+    background: rgba(247, 249, 252, 0.92) !important;
+    backdrop-filter: blur(18px) !important;
+    -webkit-backdrop-filter: blur(18px) !important;
+    border-bottom-color: rgba(15, 23, 42, 0.08) !important;
+    box-shadow: 0 8px 28px -20px rgba(15, 23, 42, 0.25);
+    padding: 11px 0 !important;
+}
+
+.ft-nav-inner {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 14px !important;
+}
+
+.ft-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.ft-logo {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+}
+
+.ft-logo-img {
+    height: 30px;
+    width: auto;
+    display: block;
+}
+
+.ft-logo small {
+    font-size: 0.72rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    color: var(--ft-primary-light) !important;
+    padding-left: 10px;
+    border-left: 1px solid rgba(15, 23, 42, 0.16);
+}
+
+.ft-pill-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 0.79rem;
+    font-weight: 600;
+    color: var(--ft-ink);
+    background: #FFFFFF;
+    border: 1px solid var(--ft-border-strong);
+    box-shadow: 0 2px 8px -4px rgba(15, 23, 42, 0.12);
+    white-space: nowrap;
+    transition: all 0.2s ease;
+}
+
+.ft-pill-link:hover {
+    background: #EFF6FF;
+    border-color: rgba(37, 99, 235, 0.35);
+    color: var(--ft-primary);
+}
+
+.ft-pill-ijec {
+    color: #C82828;
+    border-color: rgba(230, 59, 59, 0.26);
+    background: #FFF7F5;
+}
+
+.ft-pill-ijec:hover {
+    background: #FFEBE8;
+    border-color: rgba(230, 59, 59, 0.45);
+    color: #B91C1C;
+}
+
+.ft-nav-links {
+    display: flex !important;
+    align-items: center !important;
+    gap: 18px !important;
+    color: var(--ft-text) !important;
+}
+
+.ft-nav-links a {
+    font-size: 0.88rem !important;
+    font-weight: 500 !important;
+    color: var(--ft-text) !important;
+    white-space: nowrap;
+}
+
+.ft-nav-links a:hover {
+    color: var(--ft-primary) !important;
+}
+
+.ft-nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.ft-nav .hf-search-btn {
+    color: var(--ft-ink) !important;
+    background: #FFFFFF !important;
+    border-color: var(--ft-border-strong) !important;
+}
+
+.ft-nav .hf-search-btn:hover {
+    border-color: rgba(37, 99, 235, 0.4) !important;
+    color: var(--ft-primary) !important;
+}
+
+.ft-burger {
+    background: #FFFFFF !important;
+    border: 1px solid var(--ft-border-strong) !important;
+}
+
+.ft-burger span {
+    background: var(--ft-ink) !important;
+}
+
+.ft-mobile-menu {
+    background: #FFFFFF !important;
+    border: 1px solid var(--ft-border) !important;
+    box-shadow: 0 24px 60px -20px rgba(15, 23, 42, 0.24) !important;
+}
+
+.ft-mobile-menu a:not(.ft-btn-primary) {
+    color: var(--ft-text) !important;
+}
+
+.ft-mobile-menu a:not(.ft-btn-primary):hover {
+    background: var(--ft-bg-soft) !important;
+    color: var(--ft-ink) !important;
+}
+
+.ft-mobile-menu a.ft-btn-primary {
+    color: #FFFFFF !important;
+}
+
+.ft-mobile-home {
+    color: var(--ft-primary) !important;
+    font-weight: 700 !important;
+    background: rgba(37, 99, 235, 0.08);
+    border-radius: 12px;
+}
+
+.ft-mobile-ijec {
+    color: #C82828 !important;
+    font-weight: 700 !important;
+    background: rgba(230, 59, 59, 0.08);
+    border-radius: 12px;
+}
+
+/* ---- Caricature Showcase Plates ---- */
+.ft-art {
+    position: relative;
+    margin: 0 auto;
+    border-radius: 26px;
+    overflow: hidden;
+    background: var(--ft-plate);
+    border: 1px solid rgba(15, 23, 42, 0.14);
+    box-shadow: var(--ft-shadow-plate);
+}
+
+.ft-art img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.ft-hero-art {
+    max-width: 960px;
+    margin: 44px auto 0;
+}
+
+.ft-stage-art {
+    max-width: 920px;
+    margin: 52px auto 0;
+}
+
+.ft-cta-art {
+    max-width: 820px;
+    margin: 0 auto 30px;
+}
+
+.ft-art-caption {
+    text-align: center;
+    padding: 15px 22px 18px;
+    color: #CBD5E1;
+    background: linear-gradient(180deg, rgba(12, 20, 40, 0.94), #080E1E);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.94rem;
+}
+
+.ft-art-caption strong {
+    color: #FFFFFF !important;
+}
+
+/* ---- Hero (centered cool mist & cobalt-teal wash) ---- */
+.ft-aurora {
+    position: absolute;
+    inset: -18% -10% auto;
+    height: 760px;
+    background:
+        radial-gradient(ellipse 46% 52% at 20% 24%, rgba(79, 70, 229, 0.12), transparent 66%),
+        radial-gradient(ellipse 42% 48% at 80% 20%, rgba(6, 182, 212, 0.13), transparent 66%),
+        radial-gradient(ellipse 52% 40% at 50% 60%, rgba(37, 99, 235, 0.08), transparent 72%);
+    filter: blur(44px);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.ft-grid-bg {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(15, 23, 42, 0.038) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(15, 23, 42, 0.038) 1px, transparent 1px);
+    background-size: 54px 54px;
+    mask-image: radial-gradient(ellipse 80% 70% at 50% 30%, #000 18%, transparent 78%);
+    -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 30%, #000 18%, transparent 78%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.ft-hero {
+    position: relative;
+    background: transparent !important;
+    padding: 146px 0 76px !important;
+    text-align: center;
+    overflow: hidden;
+}
+
+.ft-hero-inner {
+    position: relative;
+    z-index: 1;
+}
+
+.ft-hero-badge {
+    background: #FFFFFF !important;
+    border: 1px solid rgba(79, 70, 229, 0.24) !important;
+    color: var(--ft-primary-light) !important;
+    box-shadow: 0 8px 22px -12px rgba(79, 70, 229, 0.35);
+    margin: 0 auto 24px !important;
+}
+
+.ft-hero h1 {
+    color: var(--ft-ink) !important;
+    font-size: clamp(2.4rem, 5.6vw, 4.4rem) !important;
+    line-height: 1.07 !important;
+    max-width: 900px;
+    margin: 0 auto 20px !important;
+}
+
+.ft-hero-sub {
+    color: var(--ft-text) !important;
+    max-width: 720px;
+    margin: 0 auto 28px !important;
+}
+
+.ft-hero-meta {
+    justify-content: center !important;
+    margin-bottom: 28px !important;
+}
+
+.ft-meta-chip {
+    background: #FFFFFF !important;
+    border: 1px solid var(--ft-border) !important;
+    color: var(--ft-ink) !important;
+    box-shadow: 0 4px 12px -8px rgba(15, 23, 42, 0.14);
+}
+
+.ft-hero-ctas {
+    justify-content: center !important;
+    margin-bottom: 34px !important;
+}
+
+.ft-hero-stats {
+    max-width: 820px;
+    margin: 0 auto !important;
+    padding: 20px 24px !important;
+    border-radius: 22px;
+    background: #FFFFFF;
+    border: 1px solid var(--ft-border);
+    box-shadow: var(--ft-shadow);
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 14px;
+}
+
+.ft-hero-stat strong {
+    color: var(--ft-ink) !important;
+}
+
+.ft-hero-stat strong .plus {
+    color: var(--ft-primary) !important;
+}
+
+.ft-hero-stat span {
+    color: var(--ft-text-dim) !important;
+}
+
+/* ---- Marquee ---- */
+.ft-marquee {
+    background: #FFFFFF !important;
+    border-top: 1px solid rgba(15, 23, 42, 0.08) !important;
+    border-bottom: 1px solid rgba(15, 23, 42, 0.08) !important;
+}
+
+.ft-marquee-track {
+    color: var(--ft-ink) !important;
+}
+
+.ft-marquee-track em {
+    color: var(--ft-primary) !important;
+}
+
+/* ---- Alternating Sections & Cards ---- */
+.ft-about,
+.ft-speakers,
+.ft-tickets,
+.ft-venue {
+    background: var(--ft-bg) !important;
+}
+
+.ft-experience,
+.ft-agenda,
+.ft-faq {
+    background: var(--ft-bg-soft) !important;
+    border-top: 1px solid rgba(15, 23, 42, 0.06);
+    border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.ft-about-point,
+.ft-about-quote,
+.ft-exp-card,
+.ft-speaker-card,
+.ft-day-card,
+.ft-ticket,
+.ft-sponsor-chip,
+.ft-press-chip,
+.ft-venue-card,
+.ft-faq-item {
+    background: #FFFFFF !important;
+    border: 1px solid var(--ft-border) !important;
+    box-shadow: var(--ft-shadow) !important;
+}
+
+.ft-about-copy p,
+.ft-exp-card p,
+.ft-speaker-role,
+.ft-day-sub,
+.ft-slot span,
+.ft-ticket-desc,
+.ft-ticket-note,
+.ft-speakers-note,
+.ft-sponsor-label,
+.ft-venue-copy p,
+.ft-faq-a-inner {
+    color: var(--ft-text) !important;
+}
+
+.ft-about-quote {
+    margin-top: 18px;
+    padding: 20px 22px;
+    border-radius: 18px;
+    border-left: 4px solid var(--ft-primary) !important;
+}
+
+.ft-about-quote p {
+    color: var(--ft-ink) !important;
+    font-style: italic;
+}
+
+.ft-about-quote span {
+    color: var(--ft-text-dim) !important;
+}
+
+.ft-exp-icon {
+    background: rgba(37, 99, 235, 0.09) !important;
+    border: 1px solid rgba(37, 99, 235, 0.2) !important;
+}
+
+.ft-exp-tag {
+    color: var(--ft-primary-light) !important;
+}
+
+.ft-speaker-card h3,
+.ft-exp-card h3,
+.ft-day-head h3,
+.ft-ticket h3,
+.ft-venue-copy h3,
+.ft-faq-q {
+    color: var(--ft-ink) !important;
+}
+
+.ft-speaker-age {
+    background: rgba(79, 70, 229, 0.1) !important;
+    color: var(--ft-primary-light) !important;
+}
+
+.ft-speaker-link {
+    color: var(--ft-primary) !important;
+}
+
+.ft-day-head .tag {
+    background: rgba(6, 182, 212, 0.12) !important;
+    color: #0E7490 !important;
+    border: 1px solid rgba(6, 182, 212, 0.28) !important;
+}
+
+.ft-slot {
+    border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+.ft-slot time {
+    color: var(--ft-primary) !important;
+}
+
+.ft-price {
+    color: var(--ft-ink) !important;
+}
+
+.ft-ticket-flag {
+    background: var(--ft-gradient) !important;
+    color: #FFFFFF !important;
+}
+
+.ft-ticket ul li {
+    color: var(--ft-text) !important;
+}
+
+.ft-faq-a-inner {
+    padding: 0 22px 22px !important;
+    line-height: 1.65;
+}
+
+.ft-faq-a-inner a {
+    color: var(--ft-primary) !important;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+/* ---- IJEC Cross-Link Band (warm coral accent card on light bg) ---- */
+.ft-ijec-band {
+    background: linear-gradient(135deg, #FFF5F3 0%, #FFFBEB 100%) !important;
+    border-top: 1px solid rgba(230, 59, 59, 0.16) !important;
+    border-bottom: 1px solid rgba(245, 158, 11, 0.2) !important;
+}
+
+.ft-ijec-eyebrow {
+    color: #C82828 !important;
+}
+
+.ft-ijec-copy h2 {
+    color: var(--ft-ink) !important;
+}
+
+.ft-ijec-copy p {
+    color: var(--ft-text) !important;
+}
+
+.ijec-grad {
+    background: linear-gradient(135deg, #E63B3B 0%, #F96B40 55%, #F59E0B 100%) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    color: transparent !important;
+}
+
+/* ---- CTA Bands ---- */
+.ft-cta-band {
+    position: relative;
+    background: var(--ft-bg-soft) !important;
+    border-top: 1px solid rgba(15, 23, 42, 0.07) !important;
+    border-bottom: 1px solid rgba(15, 23, 42, 0.07) !important;
+}
+
+.ft-cta-band h2 {
+    color: var(--ft-ink) !important;
+}
+
+.ft-cta-band p {
+    color: var(--ft-text) !important;
+}
+
+/* ---- Footer (cool light mist) ---- */
+.ft-footer {
+    background: #ECF1F8 !important;
+    border-top: 1px solid rgba(15, 23, 42, 0.08) !important;
+}
+
+.ft-footer-brand p,
+.ft-footer-col a,
+.ft-footer-bottom {
+    color: var(--ft-text) !important;
+}
+
+.ft-footer-col h4 {
+    color: var(--ft-ink) !important;
+}
+
+.ft-footer-col a:hover,
+.ft-footer-bottom a:hover {
+    color: var(--ft-primary) !important;
+}
+
+.ft-footer-social a {
+    background: #FFFFFF !important;
+    border: 1px solid var(--ft-border) !important;
+    color: var(--ft-ink) !important;
+}
+
+.ft-footer-social a:hover {
+    background: #EFF6FF !important;
+    border-color: rgba(37, 99, 235, 0.35) !important;
+    color: var(--ft-primary) !important;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 1120px) {
+    .ft-nav-links {
+        display: none !important;
+    }
+
+    .ft-burger {
+        display: inline-flex !important;
+    }
+
+    .ft-nav-cta {
+        display: none !important;
+    }
+}
+
+@media (max-width: 820px) {
+    .ft-hero-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+
+    .ft-logo small {
+        display: none;
+    }
+}
+
+@media (max-width: 680px) {
+    .ft-brand .ft-pill-link {
+        display: none;
+    }
+
+    .ft-logo-img {
+        height: 26px;
+    }
+
+    .ft-nav-inner {
+        gap: 10px !important;
+    }
+}

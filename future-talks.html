@@ -12,7 +12,7 @@
         content="future talks, youth entrepreneurship summit, young entrepreneurs india, founders under 17, junior entrepreneurs, kids startup event, hash future school, student founders, teen pitch competition">
     <meta name="author" content="Hash Future School">
     <meta name="robots" content="index,follow">
-    <meta name="theme-color" content="#FF4B4B">
+    <meta name="theme-color" content="#F7F9FC">
     <link rel="canonical" href="https://www.hashfuture.school/future-talks.html">
     <link rel="icon" type="image/png" href="favicon.png">
 
@@ -39,6 +39,7 @@
 
     <!-- Styles -->
     <link rel="stylesheet" href="future-talks.css?v=2">
+    <link rel="stylesheet" href="future-talks-theme.css?v=3">
     <link rel="stylesheet" href="search.css?v=1">
 
     <!-- JSON-LD Structured Data -->
@@ -84,41 +85,44 @@
     <!-- Navigation -->
     <nav class="ft-nav" id="ftNav">
         <div class="ft-container ft-nav-inner">
-            <a href="#" class="ft-logo" aria-label="Future Talks home">
-                <span class="ft-logo-badge">🎤</span>
-                <span>Future Talks<small>by Hash Future School</small></span>
-            </a>
+            <div class="ft-brand">
+                <a href="index.html" class="ft-logo" aria-label="Future Talks — back to Hash Future School home">
+                    <img src="images/logo.png" alt="Hash Future School" class="ft-logo-img" width="103" height="32">
+                    <small>Future Talks</small>
+                </a>
+                <a href="index.html" class="ft-pill-link">← Home</a>
+                <a href="ijec.html" class="ft-pill-link ft-pill-ijec">IJEC 2028</a>
+            </div>
             <div class="ft-nav-links">
                 <a href="#about">About</a>
                 <a href="#experience">Experience</a>
                 <a href="#speakers">Speakers</a>
                 <a href="#agenda">Agenda</a>
                 <a href="#tickets">Tickets</a>
-                <a href="#venue">Venue</a>
                 <a href="#faq">FAQ</a>
-                <a href="future-talks-apply.html" style="color: var(--ft-primary-light); font-weight: 700;">Apply to Speak</a>
-                <a href="ijec.html" style="color: var(--ft-accent-blue); font-weight: 700;">IJEC 🌍</a>
             </div>
-            <button type="button" class="hf-search-btn" data-hf-search-open aria-label="Search the site">
-                <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none"
-                    stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
-                    aria-hidden="true" focusable="false">
-                    <circle cx="11" cy="11" r="8" />
-                    <path d="m21 21-4.3-4.3" />
-                </svg>
-                <span>Search</span>
-            </button>
-            <a class="ft-btn ft-btn-primary ft-btn-sm ft-nav-cta"
-                href="https://wa.me/919497120591?text=Hi!%20I%20want%20to%20register%20for%20Future%20Talks%202027."
-                target="_blank" rel="noopener noreferrer">Register Now</a>
-            <button class="ft-burger" id="ftBurger" aria-label="Toggle menu" aria-expanded="false">
-                <span></span><span></span><span></span>
-            </button>
+            <div class="ft-nav-actions">
+                <button type="button" class="hf-search-btn" data-hf-search-open aria-label="Search the site">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" focusable="false">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.3-4.3" />
+                    </svg>
+                    <span>Search</span>
+                </button>
+                <a class="ft-btn ft-btn-primary ft-btn-sm ft-nav-cta" href="future-talks-apply.html">Apply to Speak</a>
+                <button class="ft-burger" id="ftBurger" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
         </div>
     </nav>
 
     <!-- Mobile Menu -->
     <div class="ft-mobile-menu" id="ftMobileMenu">
+        <a href="index.html" class="ft-mobile-home">← Back to Hash Future School</a>
+        <a href="ijec.html" class="ft-mobile-ijec">🌍 IJEC 2028 Challenge</a>
         <button type="button" class="hf-search-btn hf-search-btn--block" data-hf-search-open>
             <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none"
                 stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
@@ -135,132 +139,92 @@
         <a href="#tickets">Tickets</a>
         <a href="#venue">Venue</a>
         <a href="#faq">FAQ</a>
-        <a href="future-talks-apply.html" style="color: var(--ft-primary-light); font-weight: 700;">Apply to Speak</a>
-        <a href="ijec.html" style="color: var(--ft-accent-blue); font-weight: 700;">IJEC 🌍</a>
-        <a class="ft-btn ft-btn-primary"
-            href="https://wa.me/919497120591?text=Hi!%20I%20want%20to%20register%20for%20Future%20Talks%202027."
-            target="_blank" rel="noopener noreferrer">Register Now</a>
+        <a class="ft-btn ft-btn-primary" href="future-talks-apply.html">Apply to Speak</a>
     </div>
 
     <!-- Hero -->
     <header class="ft-hero">
-        <div class="ft-container ft-hero-grid">
-            <div class="ft-hero-content">
-                <div class="ft-hero-badge">
-                    <span class="pulse"></span>
-                    Hash Future School presents · 10 – 11 April 2027 · Kochi, Kerala, India
+        <div class="ft-aurora" aria-hidden="true"></div>
+        <div class="ft-grid-bg" aria-hidden="true"></div>
+        <div class="ft-container ft-hero-inner">
+            <div class="ft-hero-badge">
+                <span class="pulse"></span>
+                Hash Future School presents · 10 – 11 April 2027 · Kochi, Kerala, India
+            </div>
+            <h1>Where India's Youngest <span class="grad">Founders</span> Take the Stage</h1>
+            <p class="ft-hero-sub">
+                <strong>Future Talks</strong> is a two-day youth entrepreneurship summit for junior entrepreneurs who
+                started early — and are still <strong>under the age of 17</strong>. Real kids. Real businesses.
+                Real stages.
+            </p>
+            <div class="ft-hero-meta">
+                <span class="ft-meta-chip">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="4" width="18" height="18" rx="2" />
+                        <path d="M16 2v4M8 2v4M3 10h18" />
+                    </svg>
+                    10 – 11 April 2027
+                </span>
+                <span class="ft-meta-chip">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                        <circle cx="12" cy="10" r="3" />
+                    </svg>
+                    Kochi, Kerala · India
+                </span>
+                <span class="ft-meta-chip">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                        <circle cx="9" cy="7" r="4" />
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                    </svg>
+                    For Founders Aged 7 – 17
+                </span>
+            </div>
+            <div class="ft-hero-ctas">
+                <a class="ft-btn ft-btn-primary"
+                    href="https://wa.me/919497120591?text=Hi!%20I%20want%20to%20register%20for%20Future%20Talks%202027."
+                    target="_blank" rel="noopener noreferrer">
+                    Reserve My Seat
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14" />
+                        <path d="m12 5 7 7-7 7" />
+                    </svg>
+                </a>
+                <a class="ft-btn ft-btn-ghost" href="#speakers">Meet the Founders</a>
+                <a class="ft-btn ft-btn-ghost" href="ijec.html">Explore IJEC 2028</a>
+            </div>
+            <div class="ft-hero-stats">
+                <div class="ft-hero-stat">
+                    <strong>50<span class="plus">+</span></strong>
+                    <span>Young Founders</span>
                 </div>
-                <h1>Where India's Youngest <span class="grad">Founders</span> Take the Stage</h1>
-                <p class="ft-hero-sub">
-                    <strong>Future Talks</strong> is a two-day youth entrepreneurship summit for junior entrepreneurs who
-                    started early — and are still <strong>under the age of 17</strong>. Real kids. Real businesses.
-                    Real stages.
-                </p>
-                <div class="ft-hero-meta">
-                    <span class="ft-meta-chip">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="3" y="4" width="18" height="18" rx="2" />
-                            <path d="M16 2v4M8 2v4M3 10h18" />
-                        </svg>
-                        10 – 11 April 2027
-                    </span>
-                    <span class="ft-meta-chip">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-                            <circle cx="12" cy="10" r="3" />
-                        </svg>
-                        Kochi, Kerala · India
-                    </span>
-                    <span class="ft-meta-chip">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
-                            <circle cx="9" cy="7" r="4" />
-                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
-                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-                        </svg>
-                        For Founders Aged 7 – 17
-                    </span>
+                <div class="ft-hero-stat">
+                    <strong>25<span class="plus">+</span></strong>
+                    <span>Talks & Fireside Chats</span>
                 </div>
-                <div class="ft-hero-ctas">
-                    <a class="ft-btn ft-btn-primary"
-                        href="https://wa.me/919497120591?text=Hi!%20I%20want%20to%20register%20for%20Future%20Talks%202027."
-                        target="_blank" rel="noopener noreferrer">
-                        Reserve My Seat
-                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M5 12h14" />
-                            <path d="m12 5 7 7-7 7" />
-                        </svg>
-                    </a>
-                    <a class="ft-btn ft-btn-ghost" href="#speakers">Meet the Founders</a>
+                <div class="ft-hero-stat">
+                    <strong>12<span class="plus">+</span></strong>
+                    <span>Live Startup Pitches</span>
                 </div>
-                <div class="ft-hero-stats">
-                    <div class="ft-hero-stat">
-                        <strong>50<span class="plus">+</span></strong>
-                        <span>Young Founders</span>
-                    </div>
-                    <div class="ft-hero-stat">
-                        <strong>25<span class="plus">+</span></strong>
-                        <span>Talks & Fireside Chats</span>
-                    </div>
-                    <div class="ft-hero-stat">
-                        <strong>12<span class="plus">+</span></strong>
-                        <span>Live Startup Pitches</span>
-                    </div>
-                    <div class="ft-hero-stat">
-                        <strong>500<span class="plus">+</span></strong>
-                        <span>Attendees</span>
-                    </div>
+                <div class="ft-hero-stat">
+                    <strong>500<span class="plus">+</span></strong>
+                    <span>Attendees</span>
                 </div>
             </div>
-
-            <div class="ft-hero-visual">
-                <div class="ft-hero-card">
-                    <div class="headline">
-                        <h3>Main Stage · Day 1</h3>
-                        <span>Live</span>
-                    </div>
-                    <div class="ft-stage-line">
-                        <time>10:00</time>
-                        <div>
-                            <strong>Opening Keynote</strong>
-                            <span>“Age is just a number”</span>
-                        </div>
-                    </div>
-                    <div class="ft-stage-line">
-                        <time>11:30</time>
-                        <div>
-                            <strong>Fireside Chat</strong>
-                            <span>World's youngest AI instructor</span>
-                        </div>
-                    </div>
-                    <div class="ft-stage-line">
-                        <time>02:00</time>
-                        <div>
-                            <strong>Pitch Arena</strong>
-                            <span>Founders under 17 pitch live</span>
-                        </div>
-                    </div>
-                    <div class="ft-stage-line">
-                        <time>04:30</time>
-                        <div>
-                            <strong>Masterclass</strong>
-                            <span>First customer, first rupee</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="ft-hero-float ft-float-1">
-                    <span class="ico">🚀</span>
-                    <span>12 startups pitching live</span>
-                </div>
-                <div class="ft-hero-float ft-float-2">
-                    <span class="ico">🏆</span>
-                    <span>Young Founder of the Year award</span>
-                </div>
-            </div>
+            <figure class="ft-art ft-hero-art">
+                <picture>
+                    <source srcset="images/future-talks/hero-stage.webp" type="image/webp">
+                    <img src="images/future-talks/hero-stage.jpg"
+                        alt="Illustration of a young founder speaking center stage at Future Talks under cyan and indigo spotlights"
+                        fetchpriority="high" decoding="async">
+                </picture>
+            </figure>
         </div>
     </header>
 
@@ -309,10 +273,14 @@
                 </div>
             </div>
             <div class="ft-about-visual ft-reveal ft-reveal-d1">
-                <div class="ft-about-photo">
-                    <img src="images/hero-group.jpg" alt="Hash Future School young founders community"
-                        loading="lazy">
-                </div>
+                <figure class="ft-art">
+                    <picture>
+                        <source srcset="images/future-talks/fireside-chat.webp" type="image/webp">
+                        <img src="images/future-talks/fireside-chat.jpg"
+                            alt="Illustration of two young founders in a fireside chat exchanging ideas with microphones"
+                            loading="lazy" decoding="async">
+                    </picture>
+                </figure>
                 <div class="ft-about-quote">
                     <p>"In traditional school, you learn line by line to write an exam and forget it the next day.
                         Here, we build real projects, real products and real businesses."</p>
@@ -375,6 +343,18 @@
                     <span class="ft-exp-tag">Make it matter.</span>
                 </article>
             </div>
+            <figure class="ft-art ft-stage-art ft-reveal">
+                <picture>
+                    <source srcset="images/future-talks/audience-spark.webp" type="image/webp">
+                    <img src="images/future-talks/audience-spark.jpg"
+                        alt="Illustration of a young speaker mentoring three attentive younger kids with notebooks"
+                        loading="lazy" decoding="async">
+                </picture>
+                <figcaption class="ft-art-caption">
+                    <strong>Peer-to-Peer Inspiration:</strong> Every session connects builders aged 7–17 with mentors,
+                    investors, and families cheering them on.
+                </figcaption>
+            </figure>
         </div>
     </section>
 
@@ -599,11 +579,10 @@
         <div class="ft-container ft-ijec-inner ft-reveal">
             <div class="ft-ijec-icon">🌍</div>
             <div class="ft-ijec-copy">
-                <span class="ft-ijec-eyebrow">Also Running · 2026 – 27</span>
+                <span class="ft-ijec-eyebrow">Also Running · 2027 – 28</span>
                 <h2>The International Junior <span class="ijec-grad">Entrepreneurship Challenge</span></h2>
                 <p>A guided global challenge where founders aged 7–17 ideate, build and launch real ventures — with
-                    the grand finale right here at Future Talks on 10 April 2027. Registrations close 30 November
-                    2026.</p>
+                    the grand finale on 10 April 2028. Registrations close 30 November 2027.</p>
             </div>
             <div class="ft-ijec-actions">
                 <a class="ft-btn ft-btn-ijec" href="ijec.html">Explore IJEC</a>
@@ -944,6 +923,12 @@
     <!-- CTA band -->
     <section class="ft-cta-band">
         <div class="ft-container ft-reveal">
+            <figure class="ft-art ft-cta-art" aria-hidden="true">
+                <picture>
+                    <source srcset="images/future-talks/speakers-lineup.webp" type="image/webp">
+                    <img src="images/future-talks/speakers-lineup.jpg" alt="" loading="lazy" decoding="async">
+                </picture>
+            </figure>
             <h2>Your child's first business deserves a <span class="grad">first stage</span>.</h2>
             <p>Early-bird pricing ends soon. Reserve a seat — or a spotlight — at Future Talks 2027.</p>
             <div class="ft-hero-ctas">
@@ -951,6 +936,7 @@
                     href="https://wa.me/919497120591?text=Hi!%20I%20want%20to%20register%20for%20Future%20Talks%202027."
                     target="_blank" rel="noopener noreferrer">Reserve My Seat</a>
                 <a class="ft-btn ft-btn-ghost" href="future-talks-apply.html">Apply to Speak</a>
+                <a class="ft-btn ft-btn-ghost" href="index.html">← Home</a>
             </div>
         </div>
     </section>
@@ -960,9 +946,9 @@
         <div class="ft-container">
             <div class="ft-footer-grid">
                 <div class="ft-footer-brand">
-                    <a href="#" class="ft-logo">
-                        <span class="ft-logo-badge">🎤</span>
-                        <span>Future Talks<small>by Hash Future School</small></span>
+                    <a href="index.html" class="ft-logo">
+                        <img src="images/logo.png" alt="Hash Future School" class="ft-logo-img" width="103" height="32">
+                        <small>Future Talks</small>
                     </a>
                     <p>India's youth entrepreneurship summit for junior founders who started early — and are still
                         under 17.</p>
@@ -1035,7 +1021,7 @@
                 </div>
             </div>
             <div class="ft-footer-bottom">
-                <p>© 2026 Hash Future School. All rights reserved.</p>
+                <p>© <span id="ftYear">2027</span> Hash Future School. All rights reserved.</p>
                 <p>
                     <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="refund-policy.html">Refunds</a>
                 </p>
@@ -1068,20 +1054,26 @@
 
         // FAQ accordion
         document.querySelectorAll('.ft-faq-q').forEach(btn => {
+            btn.setAttribute('aria-expanded', 'false');
             btn.addEventListener('click', () => {
                 const item = btn.parentElement;
                 const answer = item.querySelector('.ft-faq-a');
                 const isOpen = item.classList.contains('open');
                 document.querySelectorAll('.ft-faq-item.open').forEach(other => {
                     other.classList.remove('open');
+                    const otherBtn = other.querySelector('.ft-faq-q');
+                    if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
                     other.querySelector('.ft-faq-a').style.maxHeight = null;
                 });
                 if (!isOpen) {
                     item.classList.add('open');
-                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                    btn.setAttribute('aria-expanded', 'true');
+                    answer.style.maxHeight = (answer.scrollHeight + 8) + 'px';
                 }
             });
         });
+        const ftYear = document.getElementById('ftYear');
+        if (ftYear) ftYear.textContent = new Date().getFullYear();
 
         // Reveal on scroll
         const revealEls = document.querySelectorAll('.ft-reveal');

@@ -1,0 +1,119 @@
+/* ============================================
+   Super Kids — Editorial Caricature Integrations
+   Seamlessly matches both light and dark bands
+   ============================================ */
+
+.sk-art-blend {
+    display: block;
+    width: 100%;
+    height: auto;
+    mix-blend-mode: multiply;
+    pointer-events: none;
+    user-select: none;
+}
+
+.sk-art-plate {
+    position: relative;
+    margin: 0 auto;
+    border-radius: 24px;
+    overflow: hidden;
+    background: #0B1222;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 24px 60px -22px rgba(8, 13, 26, 0.5);
+}
+
+.sk-art-plate img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Hero showcase plate */
+.sk-hero-art {
+    max-width: 820px;
+    margin: 40px auto 0;
+}
+
+/* About banner watercolor trio */
+.sk-about-art {
+    max-width: 640px;
+    margin: 40px auto 0;
+    mix-blend-mode: multiply;
+}
+
+/* Skills floating plane accent */
+.sk-skills {
+    position: relative;
+    overflow: hidden;
+}
+
+.sk-skills-art {
+    max-width: 210px;
+    margin: 0 auto 18px;
+    padding: 10px 12px;
+    background: #FFFFFF;
+    border-radius: 28px;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    box-shadow: 0 16px 34px -18px rgba(15, 23, 42, 0.18);
+    overflow: hidden;
+    animation: skPlaneFloat 6s ease-in-out infinite;
+}
+
+@keyframes skPlaneFloat {
+    0%, 100% { transform: translateY(0) rotate(-3deg); }
+    50% { transform: translateY(-8px) rotate(1deg); }
+}
+
+/* Milestone card thumbnail plates */
+.sk-milestone-art {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #0B1222;
+    margin: 0 auto 16px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    box-shadow: 0 12px 28px -18px rgba(15, 23, 42, 0.4);
+}
+
+.sk-milestone-art img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+/* FAQ centered mentor spot illustration */
+.sk-faq-art {
+    max-width: 250px;
+    margin: 0 auto 18px;
+    padding: 10px 12px;
+    background: #FFFFFF;
+    border-radius: 28px;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    box-shadow: 0 16px 34px -18px rgba(15, 23, 42, 0.18);
+    overflow: hidden;
+}
+
+/* Final CTA dark stage lineup */
+.sk-cta-art {
+    max-width: 780px;
+    margin: 0 auto 28px;
+}
+
+@media (max-width: 680px) {
+    .sk-skills-art {
+        max-width: 170px;
+    }
+
+    .sk-faq-art {
+        max-width: 200px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sk-skills-art {
+        animation: none;
+    }
+}

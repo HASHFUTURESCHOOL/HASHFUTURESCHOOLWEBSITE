@@ -320,19 +320,22 @@
     color: var(--primary);
 }
 
-.sj-track {
+.sj-track-hint {
+    font-size: 0.84rem;
+    color: var(--text-light, #64748B);
+    font-weight: 500;
+}
+
+.sj-track,
+.sj-grid {
     display: grid;
-    grid-auto-flow: column;
-    grid-auto-columns: minmax(290px, 360px);
-    gap: 20px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    padding-bottom: 8px;
-    scrollbar-width: thin;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    overflow: visible;
+    padding-bottom: 4px;
 }
 
 .sj-card {
-    scroll-snap-align: start;
     background: var(--bg-white);
     border: 1px solid rgba(15, 23, 42, 0.08);
     border-radius: var(--radius-lg);
@@ -351,9 +354,81 @@
 
 .sj-card-media {
     position: relative;
-    height: 190px;
+    aspect-ratio: 16 / 10;
+    height: auto;
     background: #0F172A;
     overflow: hidden;
+    cursor: pointer;
+}
+
+.sj-card-pin {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.78);
+    color: #FFFFFF;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    opacity: 0;
+    transform: translateY(-4px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    pointer-events: none;
+}
+
+.sj-card:hover .sj-card-pin,
+.sj-card-media:focus-visible .sj-card-pin {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.sj-showmore-wrap {
+    display: flex;
+    justify-content: center;
+    margin-top: 28px;
+}
+
+.sj-showmore-btn {
+    padding: 12px 28px;
+    border-radius: 999px;
+    border: 1px solid rgba(15, 23, 42, 0.14);
+    background: var(--bg-white);
+    color: var(--text-dark);
+    font-family: inherit;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-fast);
+}
+
+.sj-showmore-btn:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-md);
+}
+
+@media (max-width: 1024px) {
+    .sj-track,
+    .sj-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .sj-track,
+    .sj-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sj-track-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
 }
 
 .sj-card-media img {

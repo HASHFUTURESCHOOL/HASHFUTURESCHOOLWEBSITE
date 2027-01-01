@@ -1,0 +1,131 @@
+/* ============================================
+   Home Page Editorial Watercolor Caricatures
+   Seamless light-background spot illustrations using mix-blend-mode: multiply
+   ============================================ */
+
+.home-art-blend {
+    display: block;
+    width: 100%;
+    height: auto;
+    mix-blend-mode: multiply;
+    pointer-events: none;
+    user-select: none;
+}
+
+/* Learn-band upgrade (replaces flat inline SVG with watercolor ensemble) */
+.learn-band-art {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+.learn-band-art picture,
+.learn-band-art img {
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    border-radius: 0;
+}
+
+/* Whitespace flying-plane accent tucked into Methodology section */
+.methodology-section {
+    position: relative;
+    overflow: hidden;
+}
+
+.methodology-section > .container {
+    position: relative;
+    z-index: 1;
+}
+
+.home-float-plane {
+    position: absolute;
+    right: max(16px, calc((100vw - 1220px) / 2 - 40px));
+    top: -10px;
+    width: 210px;
+    opacity: 0.92;
+    mix-blend-mode: multiply;
+    pointer-events: none;
+    z-index: 0;
+    transform: rotate(-4deg);
+    animation: homePlaneDrift 7s ease-in-out infinite;
+}
+
+@keyframes homePlaneDrift {
+    0%, 100% { transform: translateY(0) rotate(-4deg); }
+    50% { transform: translateY(-10px) rotate(-2deg); }
+}
+
+/* Centered mentor-student caricature above FAQ */
+.home-faq-art {
+    max-width: 260px;
+    margin: 0 auto 12px;
+}
+
+.home-faq-art img {
+    width: 100%;
+    height: auto;
+}
+
+/* Keep small viewports airy and uncluttered */
+@media (max-width: 1120px) {
+    .home-float-plane {
+        display: none;
+    }
+}
+
+@media (max-width: 680px) {
+    .home-faq-art {
+        max-width: 210px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home-float-plane {
+        animation: none;
+    }
+}
+
+/* Mobile menu: keep scrollable and style nested Recognitions & MoUs group */
+.mobile-menu {
+    max-height: calc(100dvh - 116px);
+    padding-bottom: 24px;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.mobile-subgroup {
+    margin: 2px 0 4px;
+    border-radius: 10px;
+    background: rgba(15, 23, 42, 0.03);
+}
+
+.mobile-subgroup summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 14px;
+    font-size: 0.94rem;
+    font-weight: 600;
+    color: #0F172A;
+    cursor: pointer;
+    list-style: none;
+}
+
+.mobile-subgroup summary::-webkit-details-marker {
+    display: none;
+}
+
+.mobile-subgroup[open] summary .nav-caret {
+    transform: rotate(180deg);
+}
+
+.mobile-subgroup a {
+    display: block;
+    padding: 10px 14px 10px 26px !important;
+    font-size: 0.9rem !important;
+    color: #334155 !important;
+}

@@ -9,6 +9,9 @@
     var DATA_URL = 'content/student-journeys.json';
     var stories = [];
     var activeCategory = 'All';
+    var activeSpotlightId = null;
+    var showAllCards = false;
+    var INITIAL_CARDS = 3;
     var lastFocused = null;
     var els = {};
 
@@ -41,7 +44,7 @@
             '</div>';
 
         var img = photo
-            ? '<img src="' + escapeHtml(photo) + '" alt="' + alt + '" loading="lazy" data-sj-fallback-name="' + name + '" data-sj-fallback-initials="' + initials + '">'
+            ? '<img src="' + escapeHtml(photo) + '" alt="' + alt + '" loading="lazy" decoding="async" data-sj-fallback-name="' + name + '" data-sj-fallback-initials="' + initials + '">'
             : fallback;
 
         if (!showOverlay) return img;
@@ -152,7 +155,10 @@
         var meta = [story.name, story.age, story.location].filter(Boolean).map(escapeHtml).join(' · ');
         return '' +
             '<article class="sj-card">' +
-                '<div class="sj-card-media">' + mediaMarkup(story, false) + '</div>' +
+                '<div class="sj-card-media" data-sj-spotlight="' + escapeHtml(story.id) + '" role="button" tabindex="0" title="View in spotlight">' +
+                    mediaMarkup(story, false) +
+                    '<span class="sj-card-pin">Spotlight</span>' +
+                '</div>' +
                 '<div class="sj-card-body">' +
                     '<div class="sj-student-meta">' + meta + '</div>' +
                     '<h4 class="sj-card-title">' + escapeHtml(story.headline) + '</h4>' +
@@ -174,7 +180,13 @@
             return;
         }
 
-        var featuredIndex = filtered.findIndex(function (s) { return s.featured; });
+        var featuredIndex = -1;
+        if (activeSpotlightId) {
+            featuredIndex = filtered.findIndex(function (s) { return String(s.id) === String(activeSpotlightId); });
+        }
+        if (featuredIndex === -1) {
+            featuredIndex = filtered.findIndex(function (s) { return s.featured; });
+        }
         if (featuredIndex === -1) featuredIndex = 0;
 
         var spotlightStory = filtered[featuredIndex];
@@ -183,15 +195,26 @@
         var html = spotlightMarkup(spotlightStory);
 
         if (others.length) {
+            var visible = showAllCards ? others : others.slice(0, INITIAL_CARDS);
+            var remaining = others.length - visible.length;
+
             html += '' +
                 '<div class="sj-track-header">' +
                     '<h4 class="sj-track-title">More Student Journeys (' + others.length + ')</h4>' +
-                    '<div class="sj-track-controls">' +
-                        '<button type="button" class="sj-nav-btn" data-sj-scroll="-1" aria-label="Scroll stories left">‹</button>' +
-                        '<button type="button" class="sj-nav-btn" data-sj-scroll="1" aria-label="Scroll stories right">›</button>' +
-                    '</div>' +
+                    '<span class="sj-track-hint">Click any photo to feature it above</span>' +
                 '</div>' +
-                '<div class="sj-track" id="sjTrack">' + others.map(cardMarkup).join('') + '</div>';
+                '<div class="sj-track sj-grid" id="sjTrack">' + visible.map(cardMarkup).join('') + '</div>';
+
+            if (others.length > INITIAL_CARDS) {
+                html += '' +
+                    '<div class="sj-showmore-wrap">' +
+                        '<button type="button" class="sj-showmore-btn" data-sj-toggle-more>' +
+                            (showAllCards
+                                ? 'Show fewer journeys ▴'
+                                : 'Show all ' + others.length + ' journeys (+' + remaining + ' more) ▾') +
+                        '</button>' +
+                    '</div>';
+            }
         } else {
             html += '' +
                 '<div class="sj-more-note">' +
@@ -421,7 +444,27 @@
             var catBtn = e.target.closest('[data-sj-cat]');
             if (catBtn) {
                 activeCategory = catBtn.getAttribute('data-sj-cat') || 'All';
+                activeSpotlightId = null;
+                showAllCards = false;
                 renderFilters();
+                renderStories();
+                return;
+            }
+
+            var spotBtn = e.target.closest('[data-sj-spotlight]');
+            if (spotBtn) {
+                activeSpotlightId = spotBtn.getAttribute('data-sj-spotlight');
+                renderStories();
+                var spotlightEl = els.content && els.content.querySelector('.sj-spotlight');
+                if (spotlightEl) {
+                    spotlightEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+                return;
+            }
+
+            var toggleMoreBtn = e.target.closest('[data-sj-toggle-more]');
+            if (toggleMoreBtn) {
+                showAllCards = !showAllCards;
                 renderStories();
                 return;
             }
@@ -429,16 +472,6 @@
             var openBtn = e.target.closest('[data-sj-open]');
             if (openBtn) {
                 openModal(openBtn.getAttribute('data-sj-open'));
-                return;
-            }
-
-            var scrollBtn = e.target.closest('[data-sj-scroll]');
-            if (scrollBtn) {
-                var track = document.getElementById('sjTrack');
-                if (track) {
-                    var dir = Number(scrollBtn.getAttribute('data-sj-scroll')) || 1;
-                    track.scrollBy({ left: dir * 360, behavior: 'smooth' });
-                }
                 return;
             }
 
