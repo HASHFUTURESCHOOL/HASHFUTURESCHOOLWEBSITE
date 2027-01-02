@@ -133,6 +133,7 @@
             if (!response.ok) return;
             const data = await response.json();
             const posts = Array.isArray(data?.posts) ? data.posts : [];
+            if (!posts.length) return;
             await loadIndex();
             posts.forEach(post => {
                 if (!post?.slug) return;
@@ -145,6 +146,7 @@
                     text: [post.excerpt, post.category, post.author].filter(Boolean).join(' — '),
                 });
             });
+            return true;
         } catch (error) {
             console.warn('Blog posts could not be added to search:', error.message);
         }
@@ -329,6 +331,36 @@
             });
         };
 
+        // Guard against DOM re-renders (e.g. async blog post merge) swallowing
+        // a mobile tap between touchstart/pointerdown and click.
+        let interactingWithResults = false;
+        let navigated = false;
+        const navigateTo = url => {
+            if (!url || navigated) return;
+            navigated = true;
+            close();
+            window.location.assign(url);
+        };
+
+        resultsEl.addEventListener('pointerdown', event => {
+            if (event.target.closest('.hf-search-result')) {
+                interactingWithResults = true;
+                clearTimeout(debounce);
+            }
+        });
+        ['pointerup', 'pointercancel', 'mouseleave'].forEach(evt => {
+            resultsEl.addEventListener(evt, () => {
+                setTimeout(() => { interactingWithResults = false; }, 180);
+            });
+        });
+        resultsEl.addEventListener('click', event => {
+            const link = event.target.closest('.hf-search-result');
+            if (!link) return;
+            if (event.metaKey || event.ctrlKey || event.shiftKey || event.button === 1) return;
+            event.preventDefault();
+            navigateTo(link.getAttribute('href'));
+        });
+
         const setActive = index => {
             state.active = index;
             resultsEl.querySelectorAll('.hf-search-result').forEach(link => {
@@ -441,14 +473,17 @@
             await loadIndex();
             renderResults(input.value);
             input.focus();
-            loadPosts().then(() => {
-                if (input.value.trim()) renderResults(input.value);
+            loadPosts().then(added => {
+                if (added && !interactingWithResults && input.value.trim()) {
+                    renderResults(input.value);
+                }
             });
         };
 
         function close() {
             panel.hidden = true;
             document.body.classList.remove('hf-search-open');
+            interactingWithResults = false;
             if (state.answerAbort) state.answerAbort.abort();
         }
 
@@ -476,11 +511,29 @@
         });
     }
 
+    function loadChatbot() {
+        if (document.getElementById('hfcLauncher') || document.querySelector('script[data-hfc-bot]')) return;
+        const prefix = /\/global\//.test(location.pathname) ? '../' : '';
+        if (!document.querySelector('link[data-hfc-bot]')) {
+            const link = document.createElement('link');
+            link.rel = 'stylesheet';
+            link.href = `${prefix}chatbot.css?v=1`;
+            link.setAttribute('data-hfc-bot', '1');
+            document.head.appendChild(link);
+        }
+        const script = document.createElement('script');
+        script.src = `${prefix}chatbot.js?v=2`;
+        script.defer = true;
+        script.setAttribute('data-hfc-bot', '1');
+        document.body.appendChild(script);
+    }
+
     function boot() {
         initNavGroups();
         if (document.querySelector('[data-hf-search-open]') || document.querySelector('.nav-links')) {
             initSearch();
         }
+        loadChatbot();
     }
 
     if (document.readyState === 'loading') {
