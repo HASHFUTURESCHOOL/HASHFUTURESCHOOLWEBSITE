@@ -54,6 +54,11 @@
             "source": "/entrepreneurship-olympiad",
             "destination": "/ijec",
             "permanent": true
+        },
+        {
+            "source": "/pricing",
+            "destination": "/fees",
+            "permanent": true
         }
     ]
 }
