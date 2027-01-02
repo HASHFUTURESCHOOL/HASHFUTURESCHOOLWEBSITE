@@ -16,7 +16,9 @@ Hash Future School is a Kochi-based, AI-first online learning community serving 
 Hash Future School guides and prepares learners for external examinations:
 - **NIOS (National Institute of Open Schooling):** https://www.hashfuture.school/nios-online-school.html
 - **Cambridge IGCSE (Private Candidate):** https://www.hashfuture.school/igcse-private-candidate.html
-- **GED:** https://www.hashfuture.school/global/future-ready-accredited-pathways
+- **GED (General Educational Development):** https://www.hashfuture.school/ged-online-school
+- **Homeschooling in Kerala:** https://www.hashfuture.school/homeschooling-kerala
+- **Online Homeschooling in India:** https://www.hashfuture.school/online-homeschooling-india
 
 (Note: Hash Future School is not an NIOS-accredited institution or a Cambridge-registered school; board certificates are issued by the respective official boards through designated exam centres.)
 
