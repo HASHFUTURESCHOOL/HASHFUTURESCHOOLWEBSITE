@@ -190,7 +190,17 @@
         launcher.id = 'hfcLauncher';
         launcher.className = 'hfc-launcher';
         launcher.setAttribute('aria-label', 'Open Future Assist chat assistant');
-        launcher.innerHTML = `<span class="hfc-launcher-dot" aria-hidden="true"></span><span>Future Assist</span>`;
+        launcher.innerHTML = `
+            <span class="hfc-launcher-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                    <path d="M8 9h8M8 13h5" />
+                </svg>
+                <span class="hfc-launcher-dot"></span>
+            </span>
+            <span class="hfc-launcher-label">Future<br>Assist</span>
+            <span class="hfc-launcher-sub">Chat</span>`;
 
         const panel = document.createElement('section');
         panel.id = 'hfcPanel';

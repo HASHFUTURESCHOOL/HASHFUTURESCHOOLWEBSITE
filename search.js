@@ -517,12 +517,12 @@
         if (!document.querySelector('link[data-hfc-bot]')) {
             const link = document.createElement('link');
             link.rel = 'stylesheet';
-            link.href = `${prefix}chatbot.css?v=1`;
+            link.href = `${prefix}chatbot.css?v=2`;
             link.setAttribute('data-hfc-bot', '1');
             document.head.appendChild(link);
         }
         const script = document.createElement('script');
-        script.src = `${prefix}chatbot.js?v=2`;
+        script.src = `${prefix}chatbot.js?v=3`;
         script.defer = true;
         script.setAttribute('data-hfc-bot', '1');
         document.body.appendChild(script);
