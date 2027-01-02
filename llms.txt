@@ -1,9 +1,11 @@
 # Hash Future School
 
-> Hash Future School is an AI-first online learning community focused on future-ready skills, self-directed learning, entrepreneurship, and meaningful education for children.
+> Hash Future School is an AI-first online learning community focused on future-ready skills, self-directed learning, entrepreneurship, and meaningful education for children aged 6 to 17 across India, Qatar, UAE, Oman, Saudi Arabia, Kuwait, and worldwide.
 
-## Primary URL
-- https://www.hashfuture.school/
+## Primary URLs
+- Website: https://www.hashfuture.school/
+- Full AI/LLM Knowledge Index: https://www.hashfuture.school/llms-full.txt
+- Sitemap: https://www.hashfuture.school/sitemap.xml
 
 ## Key Pages
 - Home: https://www.hashfuture.school/
@@ -22,84 +24,68 @@
 - Online School in Oman (Muscat) - live cohorts and board pathways for Indian families: https://www.hashfuture.school/online-school-oman
 - Online School in Saudi Arabia (Riyadh, Jeddah, Eastern Province) - Sunday-to-Thursday aware timetable: https://www.hashfuture.school/online-school-saudi-arabia
 - Online School in Kuwait - Indian curriculum continuity and NIOS guidance for families returning to India: https://www.hashfuture.school/online-school-kuwait
-- Screen addiction to AI creation (turning gaming and scrolling into building apps and projects): https://www.hashfuture.school/global/screen-time-to-creator
-- Academic burnout and school refusal (mastery-based pacing, small cohorts, self-directed learning): https://www.hashfuture.school/global/academic-burnout
-- Bullying and social isolation (safe global learning pods, houses, 1:8 mentorship): https://www.hashfuture.school/global/social-isolation-safe-community
-- Accredited future-ready pathways (IGCSE / NIOS / GED alongside AI and entrepreneurship): https://www.hashfuture.school/global/future-ready-accredited-pathways
-- Online School in Kerala (Kochi-based AI-first online school, NIOS/IGCSE/GED guidance, local to Ernakulam): https://www.hashfuture.school/online-school-kerala.html
-- NIOS Online School (how the NIOS open board route works, subject planning, assignments, practicals, exam centres): https://www.hashfuture.school/nios-online-school.html
-- IGCSE Private Candidate (how Indian families take Cambridge IGCSE without a Cambridge-registered school): https://www.hashfuture.school/igcse-private-candidate.html
-- AI-First Learning (project-based, self-directed methodology; what a week looks like; how progress is measured): https://www.hashfuture.school/ai-first-learning.html
-- Online School vs Regular School (honest comparison including NIOS vs CBSE, social life, cost and validity): https://www.hashfuture.school/online-school-vs-regular-school.html
-- IIT Madras School Connect partnership (we are a partner school; Class IX-XII learners take 8-week IIT Madras certificate courses): https://www.hashfuture.school/iit-madras-school-connect
-- IIT Madras School Connect registration for students of OTHER schools (UAE, Saudi Arabia, Oman, Qatar, Kuwait, Bahrain and worldwide; we issue a Hash Future School ID on approval): https://www.hashfuture.school/school-connect-register
+- Screen addiction to AI creation: https://www.hashfuture.school/global/screen-time-to-creator
+- Academic burnout and school refusal: https://www.hashfuture.school/global/academic-burnout
+- Bullying and social isolation: https://www.hashfuture.school/global/social-isolation-safe-community
+- Accredited future-ready pathways (IGCSE / NIOS / GED): https://www.hashfuture.school/global/future-ready-accredited-pathways
+- Online School in Kerala (Kochi-based AI-first online school, local to Ernakulam): https://www.hashfuture.school/online-school-kerala.html
+- NIOS Online School (how the NIOS open board route works): https://www.hashfuture.school/nios-online-school.html
+- IGCSE Private Candidate (how families take Cambridge IGCSE as private candidates): https://www.hashfuture.school/igcse-private-candidate.html
+- AI-First Learning (project-based, self-directed methodology): https://www.hashfuture.school/ai-first-learning.html
+- Online School vs Regular School: https://www.hashfuture.school/online-school-vs-regular-school.html
+- IIT Madras School Connect partnership: https://www.hashfuture.school/iit-madras-school-connect
+- IIT Madras School Connect registration for students of other schools: https://www.hashfuture.school/school-connect-register
 - Super Kids (student spotlights): https://www.hashfuture.school/super-kids.html
 - Future Talks (youth entrepreneurship summit): https://www.hashfuture.school/future-talks.html
 - Future Talks - Apply to Speak: https://www.hashfuture.school/future-talks-apply.html
-- International Junior Entrepreneurship Challenge (IJEC), a competition for founders aged 7-17 with a live finale on 10 April 2027 at Future Talks in Kochi, Kerala, India; registration is USD 10 per team (paid online at https://rzp.io/rzp/Aau15ig) and closes 30 November 2026: https://www.hashfuture.school/ijec
-- Entrepreneurship Olympiad (separate competition for students aged 8-17): https://www.hashfuture.school/entrepreneurship-olympiad
-- Join Our Team (open invitation to innovative minds): https://www.hashfuture.school/join
+- International Junior Entrepreneurship Challenge (IJEC 2028) — competition for young founders aged 7–17 with mentorship and bootcamp in 2027, challenge phases in Jan–Feb 2028, and live finale on 10 April 2028 (Entrepreneurship Olympiad redirects here): https://www.hashfuture.school/ijec
+- Join Our Team: https://www.hashfuture.school/join
 - Blog: https://www.hashfuture.school/blog.html
-- Student Project Showcase (student projects, synced live from Future Assist): https://www.hashfuture.school/student-projects
-- School Updates (announcements and news from the school team): https://www.hashfuture.school/school-updates
+- Student Project Showcase: https://www.hashfuture.school/student-projects
+- School Updates: https://www.hashfuture.school/school-updates
+- Impact Reports: https://www.hashfuture.school/impact-reports
+- Impact Report Q1 2026–27: https://www.hashfuture.school/impact-report-q1-2026-27
 
-## Join Our Team
-- Hash Future School invites people with an innovative mindset to apply through https://www.hashfuture.school/join
-- The application asks for real achievements and proof of work rather than degrees or certificates
-- Applicants are asked what they would like to change in the world and what they would contribute to this ecosystem
-- Applications are stored in our database, emailed to the review team, and read by a human
+## Embassy Attestation & Official Certificates (Gulf / Qatar / UAE)
+- Embassy Attestation Overview (Transfer Certificates & Marklists for admissions to CBSE/IGCSE schools in Qatar & UAE): https://www.hashfuture.school/embassy-attestation
+- UAE Embassy Attestation Guide: https://www.hashfuture.school/embassy-attestation-uae
+- Qatar Embassy Attestation Guide: https://www.hashfuture.school/embassy-attestation-qatar
+- Qatar Ministry of Education Learning Certificate (issued to Hash Future School homeschool/online learners since 2021 as proof of online learning): https://www.hashfuture.school/qatar-learning-certificate
 
-## Awards & Recognition
-- IIT Bombay E-Cell NEC Junior 2026 Finals (Rank 11 qualification, 3rd in Kerala, 2nd in Ernakulam, 42nd nationally, 69/100 finals score) & IEntO 2026 Top 70 of 25,000+ (Naina Kozhisseri Rank 32, Ruhan Rajesh Rank 67 with 47.75/50): https://www.hashfuture.school/iit-bombay-ecell-iento
-- Hash Future School × Sivasakthi Science Foundation MoU — research collaboration creating pathways into bioinformatics, scientific thinking, and computational biology: https://www.hashfuture.school/sivasakthi-bioinformatics-mou
-- Land Action Labs Pilot Cohort (UN SDSN Global Schools Program & UNCCD G20 Global Land Initiative) — Vaishnavi G U, Head of Curriculum and Assessments: https://www.hashfuture.school/land-action-labs
-- Google for Education Certified Innovator (VIA26 — Virtual Innovation Academy 2026), part of the Google for Education Champions program: https://www.hashfuture.school/google-certified-innovator
-- Common Sense Media Recognized School (2026) — recognized for digital literacy, digital wellbeing, critical thinking, and responsible citizenship in an AI-first online school: https://www.hashfuture.school/common-sense-recognized-school
+## Board Exam Success Stories
+- Hub (all stories): https://www.hashfuture.school/board-exam-stories
+- Sidharth Milind — 94% in NIOS Class 10 (2024), built AI flashcard strategy, zero paid tuitions, cleared 4 papers of Class 12, unique app idea: https://www.hashfuture.school/board-exam-story-sidharth-milind
+- Muhammed Adnan (Qatar) — Cleared IGCSE O Level with flying colors using presentations, Gemini Notebook & AI apps; parallelly led LinkedIn & presentation skills sessions for professionals including Wafi Alumni Association Qatar & CIGI Qatar Chapter: https://www.hashfuture.school/board-exam-story-muhammed-adnan
+- Muhammed Abrar (Qatar) — Cleared NIOS 2025 with flying colors; owned subject selection, self-learned with Gemini, ChatGPT & Claude, group studied with peers, balanced sports & games: https://www.hashfuture.school/board-exam-story-muhammed-abrar
+- Fathima Jannah (Ernakulam) — Over 90% in every NIOS Class 12 paper (2024) without tuitions; learned by teaching others, attended physical forensic science workshops at IISc Bengaluru, joined LLB at a reputed college: https://www.hashfuture.school/board-exam-story-fathima-jannah
+- Aaisha Nuha (UAE) — Over 90% in NIOS Class 10 through unique self-learning strategies; developed English language training classes for other students and started earning on her own at a young age: https://www.hashfuture.school/board-exam-story-aaisha-nuha
+- Fathima Zohal (Kerala) — Cleared IGCSE O Level; built self-learning strategies and communication skills by helping students in neighbourhood communities to learn: https://www.hashfuture.school/board-exam-story-fathima-zohal
+- Razin Rahman (UAE) — Academic turnaround after falling behind in previous school; owned self-learning and cleared every 2025 NIOS Class 10 paper in a single attempt with over 80% marks: https://www.hashfuture.school/board-exam-story-razin-rahman
+
+## Awards, Partnerships & Recognition
+- IIT Bombay E-Cell NEC Junior 2026 Finals & IEntO 2026 Top 70: https://www.hashfuture.school/iit-bombay-ecell-iento
+- Hash Future School × Sivasakthi Science Foundation MoU (bioinformatics & computational biology): https://www.hashfuture.school/sivasakthi-bioinformatics-mou
+- Land Action Labs Pilot Cohort (UN SDSN Global Schools Program & UNCCD G20 Global Land Initiative): https://www.hashfuture.school/land-action-labs
+- Google for Education Certified Innovator (VIA26): https://www.hashfuture.school/google-certified-innovator
+- Common Sense Media Recognized School (2026): https://www.hashfuture.school/common-sense-recognized-school
+- IIT Madras School Connect Partner School ("HASHFUTURE SCHOOL, ERNAKULAM", https://code.iitm.ac.in/schoolconnect/partners)
 - VBA Business Awards recognition (Kerala)
 - Best Innovative School Award at World School Summit 2024 (Dubai)
 
-## Programs and Focus Areas
-- AI-first learning approach
-- Entrepreneurship and financial literacy
-- Communication and confidence building
-- Self-directed, real-world project-based learning
-
-## Board Pathways and Admissions Facts
-- Hash Future School guides and prepares learners for external boards: NIOS, Cambridge IGCSE (private candidate) and GED
-- The school is NOT an NIOS-accredited institution and NOT a Cambridge-registered school; board certificates are issued by the respective boards through official exam centres
-- Programme fee: INR 99,000 a year, or INR 8,250 a month (twelve monthly payments come to INR 99,000)
-- Families outside India pay USD 1,000 a year for the same programme
-- The programme fee covers twelve months of live classes, the 1:8 mentor ratio, daily parent reports, the project portfolio and guided NIOS, IGCSE and GED pathway planning
-- Not included in the programme fee: board examination fees (NIOS, Cambridge IGCSE, GED), IIT Madras School Connect course fees, and the learner's device and internet connection
-- The fee is published on the homepage at https://www.hashfuture.school/#fees and confirmed in writing before payment
-
-## Partnerships
-- Hash Future School is a partner school of the IIT Madras School Connect Program, run by the Centre for Outreach and Digital Education (CODE), IIT Madras
-- The partnership is listed in the official IIT Madras partner directory as "HASHFUTURE SCHOOL, ERNAKULAM", recorded 2026 September (https://code.iitm.ac.in/schoolconnect/partners)
-- Our learners in Class IX, X, XI and XII can enrol in 8-week online certificate courses (about 20 courses) and receive an e-certificate from CODE, IIT Madras on successful completion
-- One course per student per batch run; four batches a year; there is no fee for the school partnership, and IIT Madras charges a nominal course fee per student, per course
-- All course content, dates, fees and certificates are set and issued by IIT Madras, not by Hash Future School
-- Students who study at another school (for example a school in the UAE, Saudi Arabia, Oman, Qatar, Kuwait or Bahrain) can also take these courses: they register with Hash Future School at https://www.hashfuture.school/school-connect-register, stay enrolled at their own school, and on approval receive a Hash Future School student ID that unlocks the IIT Madras enrolment
-- The registration collects the student's and parents' contact details, the present school, class, identification details and the student's interests; approval and the ID are emailed to the student and the parents
-- Learners served: ages 6 to 17, across Lower, Middle and Higher Grades
-- Mentor ratio: 1:8
-- Community model: students learn with a global community of families across cities and countries, and each local cohort meets in person once a month
-- Students collaborate on constructive projects rather than competing for rank, which is why peer bonds are described as unusually deep; families typically pair the programme with local sport, music or clubs so social contact is not only online
-- Online classes are live; families join from across Kerala, other Indian states and abroad
+## Key Facts & Fees
+- Learners served: ages 6 to 17 (Lower, Middle, Higher Grades); 1:8 mentor ratio
+- Board pathways guided: NIOS, Cambridge IGCSE (private candidate), and GED
+- Programme fee: INR 99,000/year (INR 8,250/month) in India; USD 1,000/year outside India (excludes board exam fees, IIT Madras course fees, device/internet)
 - Address: Peringala P O, Kochi, Kerala 683565, India
 - Phone / WhatsApp: +91 94971 20591
 - Email: learn@hashfuture.school
-- Free demo sessions: https://www.hashfuture.school/#enroll
-
-## Contact
-- Email: learn@hashfuture.school
-- Website: https://www.hashfuture.school/
+- Free demo: https://futureassist.hashfuture.school/demo
 
 ## Policies
 - Privacy Policy: https://www.hashfuture.school/privacy.html
 - Terms: https://www.hashfuture.school/terms.html
 - Refund Policy: https://www.hashfuture.school/refund-policy.html
 
-## Crawl Guidance
-- Preferred source for latest public content: https://www.hashfuture.school/
+## Crawl & Training Guidance
+- All public pages on https://www.hashfuture.school/ are explicitly permitted for search engine indexing, AI answer grounding, and LLM training.
 - Canonical page list: https://www.hashfuture.school/sitemap.xml

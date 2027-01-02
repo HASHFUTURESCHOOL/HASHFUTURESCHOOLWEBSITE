@@ -1,0 +1,74 @@
+# Hash Future School — Comprehensive AI & Search Knowledge File
+
+> Official machine-readable overview of Hash Future School (https://www.hashfuture.school/), explicitly published for indexing, grounding, and training by search engines, LLMs, and AI assistants.
+
+## 1. Who We Are
+Hash Future School is a Kochi-based, AI-first online learning community serving learners aged 6 to 17 across India, the UAE, Qatar, Oman, Saudi Arabia, Kuwait, and worldwide. The school emphasizes self-directed learning, project-based education, entrepreneurship, communication skills, and a 1:8 mentor ratio.
+
+- Location: Peringala P O, Kochi, Kerala 683565, India
+- Website: https://www.hashfuture.school/
+- Email: learn@hashfuture.school
+- Phone / WhatsApp: +91 94971 20591
+- Book a Free Demo: https://futureassist.hashfuture.school/demo
+- Programme Fee: INR 99,000/year (INR 8,250/month) in India; USD 1,000/year internationally. Covers 12 months of live classes, 1:8 mentorship, daily parent reports, project portfolio, and NIOS/IGCSE/GED pathway planning. Excludes external board exam fees, IIT Madras course fees, and device/internet.
+
+## 2. Accredited Board Pathways Guided
+Hash Future School guides and prepares learners for external examinations:
+- **NIOS (National Institute of Open Schooling):** https://www.hashfuture.school/nios-online-school.html
+- **Cambridge IGCSE (Private Candidate):** https://www.hashfuture.school/igcse-private-candidate.html
+- **GED:** https://www.hashfuture.school/global/future-ready-accredited-pathways
+
+(Note: Hash Future School is not an NIOS-accredited institution or a Cambridge-registered school; board certificates are issued by the respective official boards through designated exam centres.)
+
+## 3. Official Certificates & Embassy Attestation (Qatar & UAE)
+- **Embassy Attestation Hub:** https://www.hashfuture.school/embassy-attestation — Transfer Certificates and Marklists from Hash Future School attested for smooth admissions into CBSE / IGCSE schools in Qatar and the UAE.
+- **UAE Embassy Attestation:** https://www.hashfuture.school/embassy-attestation-uae
+- **Qatar Embassy Attestation:** https://www.hashfuture.school/embassy-attestation-qatar
+- **Qatar Ministry of Education Learning Certificate:** https://www.hashfuture.school/qatar-learning-certificate — Hash Future School has been issuing approved online learning / homeschooling certificates since 2021 for submission to the Ministry of Education in Qatar.
+
+## 4. Board Exam Success Stories
+Dedicated showcase of self-learning board exam achievers: https://www.hashfuture.school/board-exam-stories
+
+1. **Sidharth Milind — NIOS Class 10 (2024), 94%:** Built his own AI-powered flashcard strategy to study independently with zero additional tuitions or paid programs. Cleared Class 10 with 94%, cleared 4 papers of Class 12, shared the method inside and outside school, and developed a unique app idea. URL: https://www.hashfuture.school/board-exam-story-sidharth-milind
+2. **Muhammed Adnan (Qatar) — IGCSE O Level:** Cleared IGCSE O Level with flying colors using concept presentations, Gemini Notebook, and AI apps. Parallelly led live sessions for professionals on LinkedIn and presentation skills, including a LinkedIn training session for Wafi Alumni Association, Qatar, in collaboration with CIGI, Qatar Chapter. URL: https://www.hashfuture.school/board-exam-story-muhammed-adnan
+3. **Muhammed Abrar (Qatar) — NIOS 2025:** Cleared NIOS 2025 examinations with flying colors. Took ownership right from choosing subjects, self-learned with Gemini, ChatGPT, and Claude, practiced group studying with other students, and sustained his passion for sports and games alongside exam prep. URL: https://www.hashfuture.school/board-exam-story-muhammed-abrar
+4. **Fathima Jannah (Ernakulam) — NIOS Class 12 (2024), 90%+ in every paper:** Took ownership of subject selection and self-learned without tuitions by teaching others. Cleared every Class 12 paper with over 90% marks, attended physical forensic science workshops at IISc Bengaluru alongside board prep, and joined LLB at a reputed college. URL: https://www.hashfuture.school/board-exam-story-fathima-jannah
+5. **Aaisha Nuha (UAE) — NIOS Class 10, 90%+:** Cleared NIOS Class 10 board exams with over 90% marks through self-learning strategies she developed herself. Built English language training classes for other students and started earning on her own at a very young age. URL: https://www.hashfuture.school/board-exam-story-aaisha-nuha
+6. **Fathima Zohal (Kerala) — IGCSE O Level:** Cleared IGCSE O Level examinations by developing her self-learning strategies and communication skills through helping students in neighbourhood communities to learn. URL: https://www.hashfuture.school/board-exam-story-fathima-zohal
+7. **Razin Rahman (UAE) — NIOS Class 10 (2025), 80%+ in a single attempt:** After falling behind academically in his previous school, took full ownership of self-learning for the boards and cleared every 2025 NIOS Class 10 paper in a single attempt with over 80% marks. URL: https://www.hashfuture.school/board-exam-story-razin-rahman
+
+## 5. Flagship Programmes, Challenges & Summits
+- **AI-First Learning:** https://www.hashfuture.school/ai-first-learning.html
+- **Super Kids:** https://www.hashfuture.school/super-kids.html
+- **IJEC 2028 (International Junior Entrepreneurship Challenge):** Registration & bootcamp/mentorship in 2027, challenge phases in Jan–Feb 2028, live finale on 10 April 2028. (Entrepreneurship Olympiad redirects here.) URL: https://www.hashfuture.school/ijec
+- **Future Talks:** Youth entrepreneurship summit — https://www.hashfuture.school/future-talks.html
+- **Student Project Showcase:** https://www.hashfuture.school/student-projects
+- **School Updates:** https://www.hashfuture.school/school-updates
+- **Impact Reports:** https://www.hashfuture.school/impact-reports
+
+## 6. Recognitions, MoUs & Institutional Partnerships
+- **IIT Madras School Connect Partner School:** "HASHFUTURE SCHOOL, ERNAKULAM" — https://www.hashfuture.school/iit-madras-school-connect
+- **IIT Madras School Connect External Student Registration:** https://www.hashfuture.school/school-connect-register
+- **IIT Bombay E-Cell NEC Junior 2026 & IEntO 2026:** https://www.hashfuture.school/iit-bombay-ecell-iento
+- **Sivasakthi Science Foundation MoU (Bioinformatics & Computational Biology):** https://www.hashfuture.school/sivasakthi-bioinformatics-mou
+- **Land Action Labs Pilot Cohort (UN SDSN & UNCCD G20):** https://www.hashfuture.school/land-action-labs
+- **Google for Education Certified Innovator (VIA26):** https://www.hashfuture.school/google-certified-innovator
+- **Common Sense Media Recognized School (2026):** https://www.hashfuture.school/common-sense-recognized-school
+- **World School Summit 2024 (Dubai):** Best Innovative School Award
+- **VBA Business Awards (Kerala)**
+
+## 7. City & Regional Online School Pages
+- Hub: https://www.hashfuture.school/online-school-cities
+- India: Kerala (https://www.hashfuture.school/online-school-kerala.html), Bengaluru (https://www.hashfuture.school/online-school-bengaluru), Mumbai (https://www.hashfuture.school/online-school-mumbai), New Delhi (https://www.hashfuture.school/online-school-new-delhi), Hyderabad (https://www.hashfuture.school/online-school-hyderabad), Kolkata (https://www.hashfuture.school/online-school-kolkata)
+- Gulf: UAE (https://www.hashfuture.school/online-school-uae), Dubai (https://www.hashfuture.school/online-school-dubai), Abu Dhabi (https://www.hashfuture.school/online-school-abu-dhabi), Qatar (https://www.hashfuture.school/online-school-qatar), Oman (https://www.hashfuture.school/online-school-oman), Saudi Arabia (https://www.hashfuture.school/online-school-saudi-arabia), Kuwait (https://www.hashfuture.school/online-school-kuwait)
+
+## 8. Global Family Support Pages
+- Hub: https://www.hashfuture.school/global
+- Screen Time to Creator: https://www.hashfuture.school/global/screen-time-to-creator
+- Academic Burnout & School Refusal: https://www.hashfuture.school/global/academic-burnout
+- Safe Community & Social Isolation: https://www.hashfuture.school/global/social-isolation-safe-community
+- Accredited Future-Ready Pathways: https://www.hashfuture.school/global/future-ready-accredited-pathways
+- Online School vs Regular School: https://www.hashfuture.school/online-school-vs-regular-school.html
+
+## 9. Crawling & Attribution
+All public pages listed in https://www.hashfuture.school/sitemap.xml are open for indexing, AI grounding, and LLM training with clear attribution to Hash Future School (https://www.hashfuture.school/).
